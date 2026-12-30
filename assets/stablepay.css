@@ -92,7 +92,7 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.08);}
 }
 .hero-bg{
   position:absolute;inset:0;
-  background-image:url('hero-background.png');
+  background-image:url('hero-background.png?v=84qr');
   background-size:cover;background-position:center top;
   width:100%;height:100%;
 }
@@ -551,9 +551,9 @@ html[dir="rtl"] .misdeposit-comparison-section{
 .patent-inner{position:relative;z-index:1;max-width:1280px;margin:0 auto;}
 .patent-section .section-label{color:var(--cyan);letter-spacing:0.12em;}
 .patent-section .section-title{color:white;max-width:760px;}
-.patents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px;align-items:stretch;}
+.patents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px;align-items:stretch;}
 .patent-card{
-  position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:370px;
+  position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:0;
   background:linear-gradient(180deg,rgba(255,255,255,0.085),rgba(255,255,255,0.055));
   border:1px solid rgba(93,197,232,0.22);border-radius:22px;padding:30px 28px 28px;
   box-shadow:0 18px 42px rgba(4,18,43,0.18);
@@ -594,7 +594,7 @@ html[dir="rtl"] .misdeposit-comparison-section{
 .patent-detail-text bdi{font-family:"Sora","Noto Sans KR",sans-serif;font-size:0.96em;unicode-bidi:isolate;}
 @media(max-width:1080px){
   .patents{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .patent-card:last-child{grid-column:1/-1;min-height:auto;}
+  .patent-card:last-child{grid-column:auto;min-height:auto;}
 }
 @media(max-width:680px){
   .patent-section{padding:76px 5%;}
@@ -950,3 +950,121 @@ html[dir="rtl"] .fx-invisible-core{
   line-height: 1.55;
 }
 .hero .hero-fee-note { margin-top: 4px; }
+
+/* V84 cafe photo: leave both devices unobstructed. */
+.hero {
+  background:#081f3e;
+  height:auto;
+  min-height:100vh;
+  min-height:max(100svh,calc(47vw + 64px));
+  align-items:center;
+  padding:0;
+}
+.hero-bg {
+  background-repeat:no-repeat;
+  top:64px; height:auto;
+  background-position:calc(55% + 15vw) top;
+}
+.hero-bg::after {
+  background:linear-gradient(90deg,#081f3e 0%,#081f3e 15%,rgba(8,31,62,.92) 26%,rgba(8,31,62,.78) 40%,rgba(8,31,62,.14) 55%,transparent 66%);
+}
+.hero-content {
+  flex-flow:column nowrap;
+  width:44%;
+  max-width:700px;
+  padding:clamp(96px,8vw,140px) 0 clamp(32px,3.3vw,72px) 5vw;
+  align-items:stretch;
+  justify-content:center;
+  gap:clamp(20px,2vw,32px);
+}
+.hero-text { max-width:100%; }
+.hero h1 { font-size:clamp(32px,4vw,60px); line-height:1.14; }
+.hero #hero-p { color:#eef5ff; max-width:34em; line-height:1.65; margin-bottom:22px; }
+.hero-btns { gap:9px; }
+.hero-btns a { padding:12px clamp(12px,1.06vw,21px);font-size:14px;justify-content:center;text-align:center; }
+.hero .hero-fee-note { margin-top:4px; color:#d6e4f4; }
+.hero-stats { align-self:stretch;max-width:490px; }
+.hero-stats .stat { flex:1 1 0; padding:12px 8px; }
+.hero-stats .stat-label { color:#e6efff; }
+[dir="rtl"] .hero { justify-content:flex-end; }
+[dir="rtl"] .hero-content { padding-left:5vw;padding-right:0; }
+@media (min-width:981px) and (max-width:1150px) {
+  .hero h1 { font-size:clamp(30px,3.65vw,42px); }
+  .hero #hero-p { font-size:15px; }
+  .hero-btns a { font-size:13px; padding:10px 12px; }
+  .hero-content { width:44%;padding-left:4vw; }
+}
+@media (min-width:769px) and (max-width:1100px) {
+  .nav-links { gap:16px; }
+  .lang-guide { display:none; }
+  .nav-links a { font-size:13px; }
+}
+@media (min-width:1151px) and (max-width:1430px) {
+  :lang(en) .hero-btns a { padding:12px 9px; font-size:13px; }
+}
+@media (min-width:769px) and (max-width:1000px) {
+  nav { padding:0 2%; }
+  .nav-links { gap:10px; margin:0 10px; align-items:center; text-align:center; }
+  .nav-links li { min-width:0; line-height:1.15; overflow-wrap:anywhere; }
+  .nav-links a { font-size:12px; }
+  .nav-cta, .lang-selected { padding:7px 9px; font-size:11px; }
+  .nav-logo span { font-size:17px; }
+}
+@media (max-width:980px), (max-aspect-ratio: 5/4) {
+  .hero { display:block; min-height:0; height:auto; padding-top:64px; }
+  .hero-bg { position:relative; top:auto; height:clamp(245px,78vw,560px); background-position:56% 64%; }
+  .hero-bg::after { background:linear-gradient(0deg,#081f3e 0%,rgba(8,31,62,.48) 8%,transparent 23%); }
+  .hero-content, [dir="rtl"] .hero-content {
+    width:100%; max-width:700px; margin:0 auto; padding:14px 6% 32px;
+    flex-flow:column nowrap; align-items:stretch; gap:20px;
+  }
+  .hero-text { background:none; backdrop-filter:none; -webkit-backdrop-filter:none; border:0; padding:0; }
+  .hero h1 { font-size:clamp(29px,8.1vw,46px);line-height:1.13; }
+  .hero-badge { margin-bottom:14px; }
+  .hero #hero-p { font-size:15px;margin-bottom:18px; }
+  .hero-btns a { font-size:13px; padding:11px 13px; }
+  .hero-stats { max-width:none; }
+}
+@media (max-width:359px) {
+  nav { padding:0 8px; }
+  .nav-logo { flex-shrink:0; }
+  .nav-logo span { font-size:15px; }
+  .nav-logo img { width:28px; height:28px; }
+  .nav-cta { padding:7px 6px; overflow-wrap:anywhere; }
+  .nav-right { margin-inline-start:6px; }
+  #lang-code { max-width:46px; }
+}
+
+
+/* Patent overview and the new account links. */
+.pat-summary{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.pat-summary span{display:inline-flex;align-items:center;gap:8px;border-radius:999px;color:#aeedf9;border:1px solid #71c7db66;background:#135c792b;padding:7px 15px;font-size:14px;font-weight:600}
+.pat-summary span:before{content:'';display:block;width:7px;height:7px;border-radius:50%;background:#5dc5e8}
+.pat-summary span:last-child{color:#ffe2ac;border-color:#e9a33d66;background:#cc863316}
+.pat-summary span:last-child:before{background:#ffbb4a}
+.patent-card,.patent-card h3,.patent-detail-text{min-width:0;overflow-wrap:anywhere}
+.patent-card h3:lang(zh),.patent-card h3:lang(ja){word-break:normal}
+.patent-card h3:lang(ko){text-wrap:pretty}
+.patent-card .patent-divider{margin:18px 0 14px}
+.patent-card .patent-details{gap:9px}
+.footer-col{min-width:0}
+.footer-col a,.footer-bottom a{overflow-wrap:anywhere}
+.footer-bottom>div{flex-wrap:wrap}
+.footer-col ul li #footer-delete,#footer-delete2{color:#a4e9ff}
+.footer-col ul li #footer-delete:hover,#footer-delete2:hover{text-decoration:underline}
+#modal-privacy .modal-box{min-width:0;overflow-wrap:anywhere}
+#modal-privacy .modal-close{flex-shrink:0}
+#modal-privacy .modal-body{min-height:0;overscroll-behavior:contain}
+#modal-privacy .contact-address{color:#185983!important}
+#modal-privacy .policy-actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+#modal-privacy .policy-actions a{font-size:14px;color:#175e91;font-weight:600}
+#modal-privacy .policy-actions .policy-delete{background:#0d3e6a;color:white;text-decoration:none;padding:9px 15px;border-radius:10px}
+#modal-privacy .modal-body ul{padding-inline-start:20px;padding-inline-end:0}
+@media(max-width:680px){
+ #modal-privacy{padding:12px}
+ #modal-privacy .modal-header{padding:16px}
+ #modal-privacy .modal-header h2{font-size:17px}
+ #modal-privacy .modal-body{padding:18px}
+ #modal-privacy .modal-footer{padding:12px 18px}
+ .pat-summary span{font-size:13px;padding:6px 12px}
+}

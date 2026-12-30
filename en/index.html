@@ -29,7 +29,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&amp;family=Noto+Sans+Thai:wght@300;400;500;700&amp;family=Sora:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="../assets/stablepay.css"><meta property="og:locale" content="en_US"><link rel="canonical" href="https://stablepaylabs.kr/en/"><link rel="alternate" hreflang="ko" href="https://stablepaylabs.kr/ko/"><link rel="alternate" hreflang="en" href="https://stablepaylabs.kr/en/"><link rel="alternate" hreflang="x-default" href="https://stablepaylabs.kr/"></head>
+<link rel="stylesheet" href="../assets/stablepay.css?v=20261230a"><meta property="og:locale" content="en_US"><link rel="canonical" href="https://stablepaylabs.kr/en/"><link rel="alternate" hreflang="ko" href="https://stablepaylabs.kr/ko/"><link rel="alternate" hreflang="en" href="https://stablepaylabs.kr/en/"><link rel="alternate" hreflang="x-default" href="https://stablepaylabs.kr/"></head>
 <body>
 <nav id="navbar">
 <a class="nav-logo" href="#">
@@ -100,7 +100,7 @@
 <div class="hero-stats">
 <div class="stat"><div class="stat-num">21</div><div class="stat-label" id="stat-currencies">Pricing currencies</div></div>
 <div class="stat"><div class="stat-num">15</div><div class="stat-label" id="stat-languages">Languages</div></div>
-<div class="stat"><div class="stat-num">2</div><div class="stat-label" id="stat-patents">Patents</div></div>
+<div class="stat"><div class="stat-num">2</div><div class="stat-label" id="stat-patents">Granted patents</div></div>
 </div>
 </div>
 </section>
@@ -340,6 +340,7 @@
 <div class="patent-inner">
 <div class="section-label" id="lbl-patent">PATENTS &amp; INTELLECTUAL PROPERTY</div>
 <div class="section-title" id="ttl-patent">Proven by Technology</div>
+<div class="pat-summary"><span id="pat-granted">2 granted</span><span id="pat-pending">2 pending</span></div>
 <div class="patents">
 <div class="patent-card">
 <div class="patent-num" id="pat1-label">PATENT 01</div>
@@ -368,6 +369,15 @@
 <ul class="patent-details">
 <li class="patent-detail"><span class="patent-dot"></span><span class="patent-detail-text" id="pat3-filed">Filing Date: 2026.03.31 (Application No.: 10-2026-0058433)</span></li>
 <li class="patent-detail pending"><span class="patent-dot"></span><span class="patent-detail-text" id="pat3-status">Currently under expedited examination (Patent Pending)</span></li>
+</ul>
+</div>
+<div class="patent-card is-pending">
+<div class="patent-num" id="pat4-label">PATENT 04</div>
+<h3 id="pat4-h">Patent 4: “System and method for controlling conditional blockchain return transactions linked to verified original transactions”</h3>
+<div class="patent-divider"></div>
+<ul class="patent-details">
+<li class="patent-detail"><span class="patent-dot"></span><span class="patent-detail-text" id="pat4-filed">Filing Date: 2026.10.21 (Application No.: 10-2026-0203438)</span></li>
+<li class="patent-detail pending"><span class="patent-dot"></span><span class="patent-detail-text" id="pat4-status">Patent pending in South Korea</span></li>
 </ul>
 </div>
 </div>
@@ -401,7 +411,8 @@
 <ul>
 <li><a href="#patent" id="footer-patent">Patents</a></li>
 <li><a href="mailto:stablepay2025@stablepaylabs.kr" id="footer-contact">Contact Us</a></li>
-<li><a id="footer-privacy" onclick="openModal('privacy')">Privacy Policy</a></li>
+<li><a href="../privacy.html?lang=en" id="footer-privacy" onclick="openModal('privacy');return false">Privacy Policy</a></li>
+<li><a class="footer-link" id="footer-delete" href="../delete-account.html?lang=en">Request account deletion</a></li>
 <li><a id="footer-terms" onclick="openModal('terms')">Terms of Service</a></li>
 </ul>
 </div>
@@ -417,7 +428,8 @@
 <div class="footer-bottom">
 <p>© 2025 StablePay Labs · stablepaylabs.kr · All rights reserved.</p>
 <div style="display:flex;gap:20px;">
-<a class="footer-link" id="footer-privacy2" onclick="openModal('privacy')">Privacy Policy</a>
+<a class="footer-link" href="../privacy.html?lang=en" id="footer-privacy2" onclick="openModal('privacy');return false">Privacy Policy</a>
+<a class="footer-link" id="footer-delete2" href="../delete-account.html?lang=en">Request account deletion</a>
 <a class="footer-link" id="footer-terms2" onclick="openModal('terms')">Terms of Service</a>
 </div>
 </div>
@@ -429,738 +441,425 @@
 <h2 id="modal-privacy-title">🔐 Privacy Policy</h2>
 <button class="modal-close" onclick="closeModal('privacy')">✕</button>
 </div>
-<div class="modal-body" id="privacy-body-ko" style="display: none;">
-<p class="modal-date">시행일 : 2025년 6월 17일 · 최종 수정일 : 2026년 3월 26일</p>
-<p class="modal-contact-email">문의 이메일: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-ko" lang="ko" dir="ltr" style="display: none;">
+<p class="modal-date">시행일 2025년 6월 17일 · 최종 수정일 <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ko">계정 삭제 요청</a><a href="../privacy.html?lang=ko">개인정보처리방침 전체 보기</a></div>
 <h3>제1조 (개인정보의 처리 목적)</h3>
-<p>StablePay(이하 "회사")는 다음의 목적을 위하여 개인정보를 처리합니다. 처리하고 있는 개인정보는 다음의 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
-<ul>
-<li>회원 가입 및 관리 (소셜 로그인 계정 연동)</li>
-<li>서비스 제공 및 결제 처리</li>
-<li>고객 문의 및 불만 처리</li>
-<li>서비스 개선 및 신규 서비스 개발</li>
-</ul>
+<ul><li>이메일·소셜 계정으로 가입, 로그인, 본인 확인 및 계정 복구</li><li>서비스 제공 및 결제 처리</li><li>고객 문의 및 불만 처리</li><li>서비스 개선 및 신규 서비스 개발</li></ul>
 <h3>제2조 (수집하는 개인정보 항목)</h3>
-<p>회사는 서비스 제공을 위해 최소한의 개인정보를 수집합니다.</p>
-<ul>
-<li>필수 항목 : 소셜 로그인 계정 정보(이메일 주소, 닉네임), 기기 식별 정보</li>
-<li>선택 항목 : 프로필 이미지</li>
-<li>자동 수집 항목 : 앱 사용 기록, 접속 로그, 결제 거래 내역</li>
-</ul>
+<ul><li>가입과 인증에 이메일 주소, 사용자 ID, 인증 및 복구용 PIN 검증 정보를 사용합니다. 소셜 로그인 시 제공받는 이름·닉네임과 선택 입력한 판매자 상호도 처리할 수 있습니다.</li><li>결제·정산·영수증·환불에는 지갑 주소, 코인과 네트워크, 금액, 일시, 거래 식별자와 상태를 사용합니다. 구독 확인, 위임 기능 및 고객 지원에는 해당 구매 내역, 주문·승인 기록과 문의 내용을 사용합니다.</li><li>보안, 서비스 운영 및 알림을 위해 IP 주소, 기기·앱 설치 식별자, 접속·사용 기록, 알림 토큰을 처리할 수 있습니다.</li></ul>
+<p>홈페이지는 방문 현황을 파악하기 위해 Google Analytics를 사용합니다. 쿠키, 브라우저 정보, 방문한 페이지와 이용 기록이 Google에 전송될 수 있습니다. 브라우저 설정에서 쿠키를 관리할 수 있습니다.</p>
 <h3>제3조 (개인정보의 보유 및 이용 기간)</h3>
-<ul>
-<li>회원 탈퇴 시 즉시 삭제 (단, 관련 법령에 따라 보존이 필요한 경우 해당 기간 보관)</li>
-<li>전자상거래 관련 기록 : 5년</li>
-<li>소비자 불만 및 분쟁 처리 기록 : 3년</li>
-</ul>
+<p>본인 확인 후 StablePay 계정과 이메일 주소, 프로필, 지갑 연결 정보, 알림 토큰 등 관련 데이터를 삭제합니다. 외부 지갑이나 소셜 계정은 삭제되지 않습니다.</p>
+<p>탈퇴가 완료되면 법령상 보관 대상 외의 개인정보는 지체 없이 삭제합니다.</p>
+<p>한국 전자상거래법령이 적용되는 경우 계약·청약 철회, 대금 결제 및 재화 공급 기록은 5년, 소비자 불만·분쟁 처리 기록은 3년간 별도 보관한 후 삭제합니다.</p>
+<p>공개 블록체인에 이미 기록된 지갑 주소, 거래 금액, 거래 식별자는 StablePay가 수정하거나 삭제할 수 없으며 보관 기한을 정할 수 없습니다.</p>
 <h3>제4조 (개인 키 및 지갑 정보)</h3>
-<p>StablePay는 비수탁(Non-Custodial) 구조로 운영됩니다.</p>
-<ul>
-<li>개인 키(Private Key)는 사용자의 기기 내 Android Keystore에만 저장됩니다.</li>
-<li>개인 키는 서버로 전송되거나 회사가 수탁(custody)하지 않습니다.</li>
-<li>모든 거래는 사용자가 직접 서명한 경우에만 실행됩니다.</li>
-<li>카메라는 QR 코드 스캔 용도로만 사용되며, 이미지는 저장·전송되지 않습니다.</li>
-</ul>
+<p>비수탁 지갑의 개인 키는 이용자 기기에서 관리합니다. 앱 내 지갑의 키는 Android Keystore로 보호하며 StablePay 서버로 보내지 않습니다. 카메라는 QR 인식에 사용하고 촬영 화면은 서버로 전송하지 않습니다. 서버 통신에는 HTTPS 등 암호화된 연결을 사용합니다.</p>
 <h3>제5조 (개인정보의 제3자 제공)</h3>
-<p>회사는 원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다.</p>
-<ul>
-<li>이용자가 사전에 동의한 경우</li>
-<li>법령의 규정에 의거하거나 수사기관의 요구가 있는 경우</li>
-</ul>
+<p>StablePay Labs는 인증, 데이터 저장, 서버 처리, 보안 점검 및 알림에 Google Firebase를 사용합니다. 선택한 로그인 서비스(Google, 카카오, Facebook)와는 계정·인증 정보를, Google Play와는 구독 확인 정보를 주고받습니다.</p>
+<p>결제 요청서나 영수증에는 판매자가 제공한 상호와 연락처가 표시될 수 있습니다.</p>
+<p>결제 상대방과 선택한 지갑, Reown(WalletConnect), 블록체인 네트워크 운영자는 요청 처리에 필요한 지갑 주소와 거래 정보를 받을 수 있습니다. 그 밖의 제공은 이용자 동의 또는 법적 근거가 있을 때로 제한합니다.</p>
 <h3>제6조 (이용자의 권리)</h3>
-<p>이용자는 언제든지 자신의 개인정보에 대한 열람, 수정, 삭제, 처리 정지를 요청할 수 있습니다.</p>
+<p>아래 이메일로 개인정보 열람, 정정, 삭제 또는 처리 정지를 요청할 수 있습니다. 계정 전체를 삭제하려면 계정 삭제 요청 페이지를 이용하세요.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ko">계정 삭제 요청</a><a href="../privacy.html?lang=ko">개인정보처리방침 전체 보기</a></div>
 <h3>제7조 (개인정보 보호 책임자)</h3>
-<ul>
-<li>책임자 : StablePay Labs 운영팀</li>
-<li>이메일 : <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>처리 기간 : 접수 후 7영업일 이내</li>
-</ul>
+<p>책임자 : StablePay Labs 운영팀<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>요청 접수 후 7영업일 이내에 답변드립니다.</p>
 <h3>제8조 (개인정보처리방침 변경)</h3>
 <p>이 개인정보처리방침은 시행일로부터 적용되며, 변경 사항의 시행 7일 전부터 공지사항을 통하여 고지합니다.</p>
 </div>
-<div class="modal-body" id="privacy-body-ja" style="display: none;">
-<p class="modal-date">施行日：2025年6月17日 · 最終更新日：2026年3月26日</p>
-<p class="modal-contact-email">お問い合わせメール: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-ja" lang="ja" dir="ltr" style="display: none;">
+<p class="modal-date">施行日：2025年6月17日 · 最終更新日 <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ja">アカウント削除の申請</a><a href="../privacy.html?lang=ja">プライバシーポリシー全文</a></div>
 <h3>第1条（個人情報の利用目的）</h3>
-<p>StablePay（以下「当社」）は、以下の目的のために個人情報を取り扱います。利用目的を変更する場合は、関係法令に従い、必要な手続きを行います。</p>
-<ul>
-<li>会員登録およびアカウント管理（ソーシャルログイン連携を含む）</li>
-<li>サービス提供および決済処理</li>
-<li>お問い合わせ・苦情対応</li>
-<li>サービス改善および新機能の開発</li>
-</ul>
+<ul><li>メールまたはソーシャルログインによる登録、ログイン、本人確認、アカウント復旧</li><li>サービス提供および決済処理</li><li>お問い合わせ・苦情対応</li><li>サービス改善および新機能の開発</li></ul>
 <h3>第2条（取得する個人情報の項目）</h3>
-<p>当社は、サービス提供に必要な最小限の個人情報を取得します。</p>
-<ul>
-<li>必須項目：ソーシャルログインアカウント情報（メールアドレス、ニックネーム）、端末識別情報</li>
-<li>任意項目：プロフィール画像</li>
-<li>自動取得項目：アプリ利用履歴、接続ログ、決済取引履歴</li>
-</ul>
+<ul><li>メールアドレス、ユーザーID、認証情報、復旧用PINの検証情報を使用します。ログインサービスから提供される氏名・ニックネームや任意で入力した店舗名も取り扱う場合があります。</li><li>決済、精算、領収書、返金にはウォレットアドレス、通貨、ネットワーク、金額、日時、取引ID、処理状況を使用します。定期購入の確認には購入情報、委任機能には注文と承認の記録、サポートにはお問い合わせ内容を使用します。</li><li>サービスの運営、安全確保、通知のため、IPアドレス、端末とインストールの識別子、アクセス・利用履歴、通知トークンを処理する場合があります。</li></ul>
+<p>本サイトでは訪問状況の把握に Google Analytics を使用します。Cookie、ブラウザ情報、閲覧ページや利用記録が Google に送信される場合があります。Cookie はブラウザで管理できます。</p>
 <h3>第3条（保有期間および利用期間）</h3>
-<ul>
-<li>会員退会時に速やかに削除します（ただし、法令により保存が義務付けられる場合を除きます）</li>
-<li>電子商取引に関する記録：5年間</li>
-<li>消費者からの苦情・紛争処理に関する記録：3年間</li>
-</ul>
+<p>本人確認後、StablePay アカウントとメールアドレス、プロフィール、ウォレットの連携情報、通知トークンなどの関連データを削除します。外部ウォレットやソーシャルアカウントは削除されません。</p>
+<p>会員退会時に速やかに削除します（ただし、法令により保存が義務付けられる場合を除きます）</p>
+<p>韓国の電子商取引関連法令が適用される場合、契約・申込撤回・支払い・商品提供の記録を5年間、消費者の苦情・紛争処理の記録を3年間別途保管し、期間終了後に削除します。</p>
+<p>公開ブロックチェーンに記録されたウォレットアドレス、取引金額、取引IDについて、StablePay は変更、削除、保存期間の設定ができません。</p>
 <h3>第4条（秘密鍵およびウォレット情報）</h3>
-<p>StablePayは、ノンカストディアル（Non-Custodial）方式で運営されています。</p>
-<ul>
-<li>秘密鍵（Private Key）は、ユーザー端末内の Android Keystore にのみ保存されます。</li>
-<li>秘密鍵がサーバーへ送信されたり、当社が保管したりすることはありません。</li>
-<li>すべての取引は、ユーザー本人による署名が行われた場合にのみ実行されます。</li>
-<li>カメラはQRコードの読み取りのみに使用され、画像が保存・送信されることはありません。</li>
-</ul>
+<p>非カストディアルウォレットの秘密鍵は利用者の端末で管理します。アプリ内ウォレットの鍵は Android Keystore で保護します。カメラはQRコードの読み取りに使い、撮影画像と秘密鍵は StablePay サーバーに送りません。通信には HTTPS などの暗号化を使用します。</p>
 <h3>第5条（第三者提供）</h3>
-<p>当社は、次の場合を除き、ユーザーの個人情報を第三者に提供しません。</p>
-<ul>
-<li>ユーザー本人の事前同意がある場合</li>
-<li>法令に基づく場合、または捜査機関等から適法な要請がある場合</li>
-</ul>
+<p>StablePay Labs は認証、保存、サーバー処理、安全性の確認、通知に Google Firebase を使用します。選択したログインサービス（Google、Kakao、Facebook）とはアカウント・認証情報を、Google Play とは定期購入の確認情報をやり取りします。</p>
+<p>支払いリクエストや領収書に販売者が提供した店舗名や連絡先が表示される場合があります。</p>
+<p>取引相手、選択したウォレット、Reown（WalletConnect）、ブロックチェーン事業者には、依頼の処理に必要なアドレスや取引情報が渡る場合があります。その他の提供には同意または法的根拠が必要です。</p>
 <h3>第6条（ユーザーの権利）</h3>
-<p>ユーザーは、自己の個人情報について、閲覧、訂正、削除、利用停止を請求することができます。</p>
+<p>下記のメールアドレスで開示、訂正、削除、利用停止を申請できます。アカウント全体の削除は専用ページから申請してください。</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ja">アカウント削除の申請</a><a href="../privacy.html?lang=ja">プライバシーポリシー全文</a></div>
 <h3>第7条（個人情報保護責任者）</h3>
-<ul>
-<li>責任者：StablePay Labs 運営チーム</li>
-<li>メール：<a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>対応期間：受付後7営業日以内</li>
-</ul>
+<p>責任者：StablePay Labs 運営チーム<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>受付から7営業日以内に回答します。</p>
 <h3>第8条（本方針の変更）</h3>
 <p>本個人情報処理方針は、施行日より適用されます。変更がある場合は、施行日の7日前までにお知らせします。</p>
 </div>
-<div class="modal-body" id="privacy-body-zh" style="display: none;">
-<p class="modal-date">生效日期：2025年6月17日 · 最后更新：2026年3月26日</p>
-<p class="modal-contact-email">联系邮箱: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-zh" lang="zh-Hans" dir="ltr" style="display: none;">
+<p class="modal-date">生效日期：2025年6月17日 · 最后更新 <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=zh">申请删除账号</a><a href="../privacy.html?lang=zh">查看完整隐私政策</a></div>
 <h3>第1条（个人信息处理目的）</h3>
-<p>StablePay（以下简称“公司”）仅为以下目的处理个人信息。若使用目的发生变化，将依法另行取得同意并采取必要措施。</p>
-<ul>
-<li>会员注册与管理（社交登录账号关联）</li>
-<li>服务提供与支付处理</li>
-<li>客户咨询与投诉处理</li>
-<li>服务优化与新服务开发</li>
-</ul>
+<ul><li>通过电子邮件或社交账号注册、登录、核实身份和恢复账号</li><li>服务提供与支付处理</li><li>客户咨询与投诉处理</li><li>服务优化与新服务开发</li></ul>
 <h3>第2条（收集的个人信息项目）</h3>
-<p>公司仅收集提供服务所必需的最少个人信息。</p>
-<ul>
-<li>必填项目：社交登录账号信息（电子邮箱、昵称）、设备识别信息</li>
-<li>选填项目：头像图片</li>
-<li>自动收集项目：应用使用记录、访问日志、支付交易记录</li>
-</ul>
+<ul><li>我们使用邮箱地址、用户 ID、认证信息和恢复 PIN 验证数据。我们也可能处理登录服务提供的姓名或昵称以及您选填的店名。</li><li>付款、结算、收据和退款会用到钱包地址、币种、网络、金额、时间、交易标识符和状态。购买信息用于核实订阅，订单和授权记录用于代理操作，咨询内容用于提供支持。</li><li>为保障服务运行及安全并发送通知，我们可能处理 IP 地址、设备和应用安装标识符、访问及使用日志和通知令牌。</li></ul>
+<p>本网站使用 Google Analytics 统计访问情况。Cookie、浏览器信息、浏览页面及使用数据可能发送至 Google。您可在浏览器中管理 Cookie。</p>
 <h3>第3条（个人信息保存与使用期限）</h3>
-<ul>
-<li>会员注销时立即删除（法律法规要求保存的除外）</li>
-<li>电子商务相关记录：5年</li>
-<li>消费者投诉及争议处理记录：3年</li>
-</ul>
+<p>核实身份后，我们会删除 StablePay 账号，以及邮箱地址、个人资料、钱包关联信息、通知令牌等相关数据。外部钱包和社交账号不受影响。</p>
+<p>会员注销时立即删除（法律法规要求保存的除外）</p>
+<p>在适用韩国电子商务法规时，合同、撤销订单、付款及供货记录单独保存 5 年，消费者投诉和纠纷处理记录单独保存 3 年，期满后删除。</p>
+<p>对于已写入公共区块链的钱包地址、金额和交易标识符，StablePay 无法更改、删除或设定保存期限。</p>
 <h3>第4条（私钥与钱包信息）</h3>
-<p>StablePay 采用非托管（Non-Custodial）模式运行。</p>
-<ul>
-<li>私钥（Private Key）仅保存在用户设备内的 Android Keystore 中。</li>
-<li>私钥不会被传输至服务器，也不会由公司托管。</li>
-<li>所有交易仅在用户亲自签名后才会执行。</li>
-<li>相机仅用于扫描二维码，图像不会被保存或传输。</li>
-</ul>
+<p>非托管钱包的私钥由您在设备上管理。应用内钱包的密钥由 Android Keystore 保护。摄像头用于扫描二维码，私钥和拍摄画面不会发送到 StablePay 服务器。服务器通信使用 HTTPS 等加密连接。</p>
 <h3>第5条（向第三方提供个人信息）</h3>
-<p>除以下情形外，公司原则上不会向第三方提供用户个人信息：</p>
-<ul>
-<li>用户事先同意的情况</li>
-<li>法律法规要求或侦查机关依法提出请求的情况</li>
-</ul>
+<p>StablePay Labs 使用 Google Firebase 进行认证、存储、服务器处理、安全检查和通知。我们与您选择的登录服务（Google、Kakao 或 Facebook）交换账号和认证信息，与 Google Play 交换订阅验证信息。</p>
+<p>付款请求或收据可能显示卖家提供的店名及联系方式。</p>
+<p>交易对方、您选择的钱包、Reown（WalletConnect）及区块链网络服务商可能收到处理请求所需的钱包地址及交易信息。其他披露需获得同意或具备法律依据。</p>
 <h3>第6条（用户权利）</h3>
-<p>用户可随时通过电子邮件申请查阅、更正、删除或停止处理其个人信息。</p>
+<p>如需查阅、更正、删除个人信息或限制处理，请发送邮件。若要删除整个账号，请前往账号删除申请页面。</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=zh">申请删除账号</a><a href="../privacy.html?lang=zh">查看完整隐私政策</a></div>
 <h3>第7条（个人信息保护负责人）</h3>
-<ul>
-<li>负责人：StablePay Labs 运营团队</li>
-<li>邮箱：<a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>处理期限：受理后 7 个工作日内</li>
-</ul>
+<p>负责人：StablePay Labs 运营团队<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>我们将在收到申请后 7 个工作日内回复。</p>
 <h3>第8条（隐私政策的变更）</h3>
 <p>本政策如有变更，将至少提前 7 日通过应用内公告进行通知。</p>
 </div>
-<div class="modal-body" id="privacy-body-zh-hk" style="display: none;">
-<p class="modal-date">生效日期：2025年6月17日 · 最後更新：2026年3月26日</p>
-<p class="modal-contact-email">聯絡電郵: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-zh-hk" lang="zh-HK" dir="ltr" style="display: none;">
+<p class="modal-date">生效日期：2025年6月17日 · 最後更新 <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=zh-hk">申請刪除帳戶</a><a href="../privacy.html?lang=zh-hk">查看完整私隱政策</a></div>
 <h3>第1條（個人資料處理目的）</h3>
-<p>StablePay（以下簡稱“公司”）僅會基於以下目的處理個人資料。如處理目的有所變更，將依法另行取得同意並採取所需措施。</p>
-<ul>
-<li>會員註冊及管理（社交登入帳號綁定）</li>
-<li>提供服務及處理付款</li>
-<li>處理客戶查詢及投訴</li>
-<li>改善服務及開發新服務</li>
-</ul>
+<ul><li>透過電郵或社交帳戶登記、登入、核實身分及復原帳戶</li><li>提供服務及處理付款</li><li>處理客戶查詢及投訴</li><li>改善服務及開發新服務</li></ul>
 <h3>第2條（收集的個人資料項目）</h3>
-<p>公司只會收集提供服務所需的最少個人資料。</p>
-<ul>
-<li>必填項目：社交登入帳號資訊（電郵地址、暱稱）、裝置識別資訊</li>
-<li>選填項目：頭像圖片</li>
-<li>自動收集項目：應用程式使用記錄、存取日誌、付款交易記錄</li>
-</ul>
+<ul><li>我們使用電郵地址、用戶 ID、認證資料及復原 PIN 驗證資料，亦可能處理登入服務提供的姓名或暱稱及您選填的店舖名稱。</li><li>付款、結算、收據及退款會用到錢包地址、幣種、網絡、金額、時間、交易識別碼及狀態。購買資料用於核實訂閱，訂單及授權紀錄用於委派操作，查詢內容用於客戶支援。</li><li>為維持服務運作、保障安全及傳送通知，我們可能處理 IP 地址、裝置及安裝識別碼、存取及使用紀錄和通知權杖。</li></ul>
+<p>本網站使用 Google Analytics 統計瀏覽情況。Cookie、瀏覽器資料、到訪頁面及使用紀錄可能傳送至 Google。您可在瀏覽器管理 Cookie。</p>
 <h3>第3條（個人資料保存與使用期限）</h3>
-<ul>
-<li>會員註銷時立即刪除（法律法規要求保存的除外）</li>
-<li>電子商務相關紀錄：5 年</li>
-<li>消費者投訴及爭議處理紀錄：3 年</li>
-</ul>
+<p>核實身分後，我們會刪除 StablePay 帳戶及電郵地址、個人檔案、錢包連結資料、通知權杖等相關數據。外部錢包及社交帳戶不受影響。</p>
+<p>會員註銷時立即刪除（法律法規要求保存的除外）</p>
+<p>如適用韓國電子商務法規，合約、撤銷訂單、付款及供貨紀錄會分開保存 5 年，消費者投訴及糾紛處理紀錄則分開保存 3 年，期滿後刪除。</p>
+<p>StablePay 無法更改或刪除已寫入公有區塊鏈的錢包地址、金額及交易識別碼，亦無法設定其保存期限。</p>
 <h3>第4條（私鑰與錢包資訊）</h3>
-<p>StablePay 採用非託管（Non-Custodial）模式運作。</p>
-<ul>
-<li>私鑰（Private Key）僅保存在用戶裝置內的 Android Keystore 中。</li>
-<li>私鑰不會被傳輸至伺服器，也不會由公司託管。</li>
-<li>所有交易僅會在用戶親自簽署後才會執行。</li>
-<li>相機僅用於掃描 QR Code，影像不會被儲存或傳輸。</li>
-</ul>
+<p>非託管錢包的私鑰由您在裝置上管理。應用程式內的錢包密鑰由 Android Keystore 保護。相機用於掃描二維碼，私鑰及拍攝影像不會傳送至 StablePay 伺服器。伺服器通訊使用 HTTPS 等加密連線。</p>
 <h3>第5條（向第三方提供個人資料）</h3>
-<p>除以下情形外，公司原則上不會向第三方提供用戶個人資料：</p>
-<ul>
-<li>用戶事先同意的情況</li>
-<li>法律法規另有要求，或偵查機關依法提出請求的情況</li>
-</ul>
+<p>StablePay Labs 使用 Google Firebase 處理認證、儲存、伺服器運算、安全檢查及通知。我們與您選擇的登入服務（Google、Kakao 或 Facebook）交換帳戶及認證資料，並與 Google Play 交換訂閱驗證資料。</p>
+<p>付款要求或收據可能顯示賣方提供的店舖名稱和聯絡資料。</p>
+<p>交易對方、您選用的錢包、Reown（WalletConnect）及區塊鏈網絡供應商可能收到處理請求所需的錢包地址及交易資料。其他披露須獲同意或有法律依據。</p>
 <h3>第6條（用戶權利）</h3>
-<p>用戶可隨時透過電郵申請查閱、更正、刪除或停止處理其個人資料。</p>
+<p>您可透過電郵要求查閱、更正、刪除個人資料或限制其處理。如要刪除整個帳戶，請使用帳戶刪除申請頁面。</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=zh-hk">申請刪除帳戶</a><a href="../privacy.html?lang=zh-hk">查看完整私隱政策</a></div>
 <h3>第7條（個人資料保護負責人）</h3>
-<ul>
-<li>負責人：StablePay Labs 運營團隊</li>
-<li>電郵：<a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>處理期限：收到申請後 7 個工作天內</li>
-</ul>
+<p>負責人：StablePay Labs 運營團隊<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>我們會在收到申請後 7 個工作天內回覆。</p>
 <h3>第8條（私隱政策的變更）</h3>
 <p>本政策如有任何變更，將至少提前 7 日於 App 內公告通知。</p>
 </div>
-<div class="modal-body" id="privacy-body-th" style="display: none;">
-<p class="modal-date">มีผลใช้บังคับ: 17 มิถุนายน 2025 · อัปเดตล่าสุด: 26 มีนาคม 2026</p>
-<p class="modal-contact-email">อีเมลติดต่อ: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-th" lang="th" dir="ltr" style="display: none;">
+<p class="modal-date">มีผลใช้บังคับ: 17 มิถุนายน 2025 · ปรับปรุงล่าสุด <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=th">ขอลบบัญชี</a><a href="../privacy.html?lang=th">ดูนโยบายความเป็นส่วนตัวฉบับเต็ม</a></div>
 <h3>ข้อ 1 (วัตถุประสงค์ของการประมวลผลข้อมูลส่วนบุคคล)</h3>
-<p>StablePay (ต่อไปนี้เรียกว่า “บริษัท”) ประมวลผลข้อมูลส่วนบุคคลเพื่อวัตถุประสงค์ดังต่อไปนี้ ข้อมูลส่วนบุคคลที่บริษัทประมวลผลจะไม่ถูกนำไปใช้เพื่อวัตถุประสงค์อื่นนอกเหนือจากที่ระบุไว้ และหากมีการเปลี่ยนแปลงวัตถุประสงค์การใช้งาน บริษัทจะดำเนินมาตรการที่จำเป็น เช่น การขอความยินยอมเพิ่มเติมแยกต่างหาก</p>
-<ul>
-<li>การสมัครสมาชิกและการจัดการสมาชิก (การเชื่อมโยงบัญชีโซเชียลล็อกอิน)</li>
-<li>การให้บริการและการประมวลผลการชำระเงิน</li>
-<li>การตอบคำถามของลูกค้าและการจัดการข้อร้องเรียน</li>
-<li>การปรับปรุงบริการและการพัฒนาบริการใหม่</li>
-</ul>
+<ul><li>สมัคร เข้าสู่ระบบ ยืนยันตัวตน และกู้คืนบัญชีผ่านอีเมลหรือบัญชีโซเชียล</li><li>การให้บริการและการประมวลผลการชำระเงิน</li><li>การตอบคำถามของลูกค้าและการจัดการข้อร้องเรียน</li><li>การปรับปรุงบริการและการพัฒนาบริการใหม่</li></ul>
 <h3>ข้อ 2 (รายการข้อมูลส่วนบุคคลที่เก็บรวบรวม)</h3>
-<p>บริษัทเก็บรวบรวมข้อมูลส่วนบุคคลขั้นต่ำที่จำเป็นต่อการให้บริการ</p>
-<ul>
-<li>ข้อมูลที่จำเป็น: ข้อมูลบัญชีโซเชียลล็อกอิน (ที่อยู่อีเมล, ชื่อเล่น), ข้อมูลระบุอุปกรณ์</li>
-<li>ข้อมูลเพิ่มเติมโดยสมัครใจ: รูปโปรไฟล์</li>
-<li>ข้อมูลที่เก็บโดยอัตโนมัติ: ประวัติการใช้งานแอป, บันทึกการเข้าถึง, ประวัติการทำธุรกรรมการชำระเงิน</li>
-</ul>
+<ul><li>เราใช้อีเมล รหัสผู้ใช้ ข้อมูลยืนยันตัวตน และข้อมูลตรวจสอบ PIN กู้คืน รวมถึงอาจใช้ชื่อหรือชื่อเล่นจากบริการเข้าสู่ระบบและชื่อร้านที่คุณเลือกกรอก</li><li>เราใช้ที่อยู่กระเป๋าเงิน สินทรัพย์ เครือข่าย จำนวนเงิน เวลา รหัสและสถานะธุรกรรมเพื่อชำระเงิน สรุปยอด ออกใบเสร็จ และคืนเงิน ใช้ประวัติการซื้อเพื่อตรวจสอบสมาชิก บันทึกคำสั่งซื้อและการอนุมัติสำหรับงานที่มอบหมาย และข้อความเพื่อตอบคำถาม</li><li>เราอาจใช้ที่อยู่ IP รหัสอุปกรณ์และการติดตั้ง บันทึกการเข้าถึงและการใช้งาน และโทเค็นการแจ้งเตือนเพื่อให้บริการ รักษาความปลอดภัย และส่งการแจ้งเตือน</li></ul>
+<p>เว็บไซต์ใช้ Google Analytics เพื่อนับการเข้าชม อาจส่งคุกกี้ ข้อมูลเบราว์เซอร์ หน้าที่ดู และข้อมูลการใช้งานไปยัง Google คุณจัดการคุกกี้ได้ในเบราว์เซอร์</p>
 <h3>ข้อ 3 (ระยะเวลาการเก็บรักษาและการใช้ข้อมูลส่วนบุคคล)</h3>
-<ul>
-<li>ลบทันทีเมื่อสมาชิกยกเลิกการใช้งาน (ยกเว้นกรณีที่กฎหมายที่เกี่ยวข้องกำหนดให้ต้องเก็บรักษาไว้ตามระยะเวลานั้น)</li>
-<li>บันทึกที่เกี่ยวข้องกับพาณิชย์อิเล็กทรอนิกส์: 5 ปี</li>
-<li>บันทึกเกี่ยวกับข้อร้องเรียนและการระงับข้อพิพาทของผู้บริโภค: 3 ปี</li>
-</ul>
+<p>หลังยืนยันตัวตน เราจะลบบัญชี StablePay และข้อมูลที่เกี่ยวข้อง เช่น อีเมล โปรไฟล์ การเชื่อมโยงกระเป๋าเงิน และโทเค็นการแจ้งเตือน โดยไม่กระทบกระเป๋าเงินภายนอกหรือบัญชีโซเชียล</p>
+<p>ลบทันทีเมื่อสมาชิกยกเลิกการใช้งาน (ยกเว้นกรณีที่กฎหมายที่เกี่ยวข้องกำหนดให้ต้องเก็บรักษาไว้ตามระยะเวลานั้น)</p>
+<p>เมื่อกฎหมายพาณิชย์อิเล็กทรอนิกส์ของเกาหลีใต้มีผลใช้บังคับ เราจะแยกเก็บบันทึกสัญญา การยกเลิก การชำระเงิน และการส่งมอบสินค้าไว้ 5 ปี และบันทึกข้อร้องเรียนหรือข้อพิพาทของผู้บริโภคไว้ 3 ปี แล้วจึงลบเมื่อครบกำหนด</p>
+<p>StablePay ไม่สามารถแก้ไข ลบ หรือกำหนดระยะเวลาเก็บที่อยู่กระเป๋าเงิน จำนวนเงิน และรหัสธุรกรรมที่บันทึกลงในบล็อกเชนสาธารณะแล้ว</p>
 <h3>ข้อ 4 (คีย์ส่วนตัวและข้อมูลกระเป๋าเงิน)</h3>
-<p>StablePay ดำเนินงานในโครงสร้างแบบไม่รับฝากทรัพย์สิน (Non-Custodial)</p>
-<ul>
-<li>คีย์ส่วนตัว (Private Key) จะถูกเก็บไว้เฉพาะใน Android Keystore ภายในอุปกรณ์ของผู้ใช้เท่านั้น</li>
-<li>คีย์ส่วนตัวจะไม่ถูกส่งไปยังเซิร์ฟเวอร์ และบริษัทจะไม่เป็นผู้รับฝากทรัพย์สินแทนผู้ใช้</li>
-<li>ทุกธุรกรรมจะดำเนินการได้ก็ต่อเมื่อผู้ใช้ลงนามอนุมัติด้วยตนเองเท่านั้น</li>
-<li>กล้องจะถูกใช้เพื่อการสแกน QR code เท่านั้น และจะไม่มีการจัดเก็บหรือส่งภาพ</li>
-</ul>
+<p>คุณควบคุมคีย์ส่วนตัวของกระเป๋าเงินบนอุปกรณ์ โดย Android Keystore ปกป้องคีย์ของกระเป๋าเงินในแอป กล้องใช้สแกน QR และจะไม่ส่งภาพหรือคีย์ส่วนตัวไปยังเซิร์ฟเวอร์ StablePay การเชื่อมต่อกับเซิร์ฟเวอร์มีการเข้ารหัส เช่น HTTPS</p>
 <h3>ข้อ 5 (การให้ข้อมูลส่วนบุคคลแก่บุคคลที่สาม)</h3>
-<p>โดยหลักการแล้ว บริษัทจะไม่ให้ข้อมูลส่วนบุคคลของผู้ใช้แก่บุคคลที่สาม</p>
-<ul>
-<li>กรณีที่ผู้ใช้ได้ให้ความยินยอมไว้ล่วงหน้า</li>
-<li>กรณีที่มีกฎหมายกำหนดไว้ หรือมีคำขอจากหน่วยงานสืบสวน</li>
-</ul>
+<p>StablePay Labs ใช้ Google Firebase เพื่อยืนยันตัวตน จัดเก็บและประมวลผลข้อมูลบนเซิร์ฟเวอร์ ตรวจสอบความปลอดภัย และแจ้งเตือน เราแลกเปลี่ยนข้อมูลบัญชีและการยืนยันตัวตนกับบริการที่คุณเลือก (Google, Kakao หรือ Facebook) และข้อมูลตรวจสอบการสมัครใช้บริการกับ Google Play</p>
+<p>คำขอชำระเงินหรือใบเสร็จอาจแสดงชื่อร้านและข้อมูลติดต่อที่ผู้ขายระบุ</p>
+<p>คู่ธุรกรรม กระเป๋าเงินที่คุณเลือก Reown (WalletConnect) และผู้ให้บริการเครือข่ายบล็อกเชนอาจได้รับที่อยู่กระเป๋าเงินและข้อมูลธุรกรรมที่จำเป็น การเปิดเผยอื่นต้องมีความยินยอมหรือฐานทางกฎหมาย</p>
 <h3>ข้อ 6 (สิทธิของผู้ใช้)</h3>
-<p>ผู้ใช้สามารถขอเข้าถึง แก้ไข ลบ หรือขอให้ระงับการประมวลผลข้อมูลส่วนบุคคลของตนได้ทุกเมื่อ</p>
+<p>ส่งอีเมลเพื่อขอเข้าถึง แก้ไข ลบ หรือจำกัดการประมวลผลข้อมูล หากต้องการลบทั้งบัญชี โปรดใช้หน้าขอลบบัญชี</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=th">ขอลบบัญชี</a><a href="../privacy.html?lang=th">ดูนโยบายความเป็นส่วนตัวฉบับเต็ม</a></div>
 <h3>ข้อ 7 (ผู้รับผิดชอบการคุ้มครองข้อมูลส่วนบุคคล)</h3>
-<ul>
-<li>ผู้รับผิดชอบ: ทีมปฏิบัติการ StablePay Labs</li>
-<li>อีเมล: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>ระยะเวลาดำเนินการ: ภายใน 7 วันทำการนับจากวันที่รับเรื่อง</li>
-</ul>
+<p>ผู้รับผิดชอบ: ทีมปฏิบัติการ StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>เราจะตอบกลับภายใน 7 วันทำการหลังได้รับคำขอ</p>
 <h3>ข้อ 8 (การเปลี่ยนแปลงนโยบายความเป็นส่วนตัว)</h3>
 <p>นโยบายความเป็นส่วนตัวฉบับนี้มีผลบังคับใช้ตั้งแต่วันที่ระบุไว้ และหากมีการเปลี่ยนแปลงใด ๆ บริษัทจะแจ้งให้ทราบผ่านประกาศล่วงหน้าอย่างน้อย 7 วันก่อนวันที่มีผลบังคับใช้</p>
 </div>
-<div class="modal-body" id="privacy-body-vi" style="display: none;">
-<p class="modal-date">Có hiệu lực từ: 17 tháng 6 năm 2025 · Cập nhật lần cuối: 26 tháng 3 năm 2026</p>
-<p class="modal-contact-email">Email liên hệ: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-vi" lang="vi" dir="ltr" style="display: none;">
+<p class="modal-date">Có hiệu lực từ: 17 tháng 6 năm 2025 · Cập nhật lần cuối <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=vi">Yêu cầu xóa tài khoản</a><a href="../privacy.html?lang=vi">Xem toàn bộ chính sách quyền riêng tư</a></div>
 <h3>Điều 1 (Mục đích xử lý dữ liệu cá nhân)</h3>
-<p>StablePay (sau đây gọi là “Công ty”) xử lý dữ liệu cá nhân cho các mục đích sau. Dữ liệu cá nhân đang được xử lý sẽ không được sử dụng cho mục đích nào khác ngoài các mục đích dưới đây; nếu mục đích sử dụng thay đổi, Công ty sẽ thực hiện các biện pháp cần thiết như xin sự đồng ý riêng.</p>
-<ul>
-<li>Đăng ký và quản lý thành viên (liên kết tài khoản đăng nhập mạng xã hội)</li>
-<li>Cung cấp dịch vụ và xử lý thanh toán</li>
-<li>Tiếp nhận yêu cầu và xử lý khiếu nại của khách hàng</li>
-<li>Cải thiện dịch vụ và phát triển dịch vụ mới</li>
-</ul>
+<ul><li>Đăng ký, đăng nhập, xác thực và khôi phục tài khoản qua email hoặc mạng xã hội</li><li>Cung cấp dịch vụ và xử lý thanh toán</li><li>Tiếp nhận yêu cầu và xử lý khiếu nại của khách hàng</li><li>Cải thiện dịch vụ và phát triển dịch vụ mới</li></ul>
 <h3>Điều 2 (Các loại dữ liệu cá nhân được thu thập)</h3>
-<p>Công ty chỉ thu thập lượng dữ liệu cá nhân tối thiểu cần thiết để cung cấp dịch vụ.</p>
-<ul>
-<li>Thông tin bắt buộc: thông tin tài khoản đăng nhập mạng xã hội (địa chỉ email, biệt danh), thông tin nhận diện thiết bị</li>
-<li>Thông tin tùy chọn: ảnh hồ sơ</li>
-<li>Thông tin được thu thập tự động: lịch sử sử dụng ứng dụng, nhật ký truy cập, lịch sử giao dịch thanh toán</li>
-</ul>
+<ul><li>Chúng tôi sử dụng email, ID người dùng, thông tin xác thực và dữ liệu kiểm tra mã PIN khôi phục. Chúng tôi có thể xử lý tên hoặc biệt danh từ dịch vụ đăng nhập và tên cửa hàng bạn tự điền.</li><li>Địa chỉ ví, loại tài sản, mạng, số tiền, thời gian, mã và trạng thái giao dịch phục vụ thanh toán, quyết toán, biên nhận và hoàn tiền. Thông tin mua hàng dùng để xác minh gói đăng ký, đơn hàng và phê duyệt dùng cho tác vụ ủy quyền, nội dung yêu cầu dùng để hỗ trợ.</li><li>Chúng tôi có thể xử lý địa chỉ IP, mã thiết bị và bản cài đặt, nhật ký truy cập và sử dụng, mã thông báo đẩy để vận hành, bảo vệ dịch vụ và gửi thông báo.</li></ul>
+<p>Trang web dùng Google Analytics để thống kê lượt truy cập. Cookie, thông tin trình duyệt, trang đã xem và dữ liệu sử dụng có thể được gửi tới Google. Bạn có thể quản lý cookie trong trình duyệt.</p>
 <h3>Điều 3 (Thời gian lưu giữ và sử dụng dữ liệu cá nhân)</h3>
-<ul>
-<li>Xóa ngay khi thành viên hủy tài khoản (tuy nhiên, nếu pháp luật liên quan yêu cầu lưu giữ thì sẽ lưu trong thời hạn đó)</li>
-<li>Hồ sơ liên quan đến thương mại điện tử: 5 năm</li>
-<li>Hồ sơ khiếu nại của người tiêu dùng và giải quyết tranh chấp: 3 năm</li>
-</ul>
+<p>Sau khi xác minh, chúng tôi xóa tài khoản StablePay và dữ liệu liên quan như email, hồ sơ, liên kết ví và mã thông báo đẩy. Ví bên ngoài và tài khoản mạng xã hội vẫn được giữ nguyên.</p>
+<p>Xóa ngay khi thành viên hủy tài khoản (tuy nhiên, nếu pháp luật liên quan yêu cầu lưu giữ thì sẽ lưu trong thời hạn đó)</p>
+<p>Khi luật thương mại điện tử Hàn Quốc áp dụng, hồ sơ hợp đồng, hủy đơn, thanh toán và cung cấp hàng hóa được lưu riêng 5 năm. Hồ sơ khiếu nại và tranh chấp của người tiêu dùng được lưu riêng 3 năm. Hết hạn, chúng tôi xóa các hồ sơ này.</p>
+<p>StablePay không thể sửa, xóa hay đặt hạn lưu giữ địa chỉ ví, số tiền và mã giao dịch đã ghi trên blockchain công khai.</p>
 <h3>Điều 4 (Khóa riêng tư và thông tin ví)</h3>
-<p>StablePay được vận hành theo cấu trúc không lưu ký (Non-Custodial).</p>
-<ul>
-<li>Khóa riêng tư (Private Key) chỉ được lưu trong Android Keystore trên thiết bị của người dùng.</li>
-<li>Khóa riêng tư không được gửi lên máy chủ và Công ty không nắm giữ (custody) khóa này.</li>
-<li>Mọi giao dịch chỉ được thực hiện khi người dùng trực tiếp ký xác nhận.</li>
-<li>Camera chỉ được sử dụng để quét mã QR; hình ảnh không được lưu trữ hoặc truyền đi.</li>
-</ul>
+<p>Bạn quản lý khóa riêng của ví tự lưu ký trên thiết bị. Android Keystore bảo vệ khóa ví trong ứng dụng. Camera dùng để quét mã QR. Khóa riêng và hình ảnh camera không được gửi tới máy chủ StablePay. Kết nối máy chủ được mã hóa bằng HTTPS hoặc phương thức tương tự.</p>
 <h3>Điều 5 (Cung cấp dữ liệu cá nhân cho bên thứ ba)</h3>
-<p>Về nguyên tắc, Công ty không cung cấp dữ liệu cá nhân của người dùng cho bên thứ ba.</p>
-<ul>
-<li>Trường hợp người dùng đã đồng ý trước</li>
-<li>Trường hợp có quy định của pháp luật hoặc có yêu cầu từ cơ quan điều tra</li>
-</ul>
+<p>StablePay Labs dùng Google Firebase để xác thực, lưu trữ, xử lý trên máy chủ, kiểm tra bảo mật và gửi thông báo. Chúng tôi trao đổi thông tin tài khoản và xác thực với dịch vụ đăng nhập bạn chọn (Google, Kakao hoặc Facebook) và thông tin xác minh gói đăng ký với Google Play.</p>
+<p>Yêu cầu thanh toán hoặc biên nhận có thể hiển thị tên cửa hàng và thông tin liên hệ do người bán cung cấp.</p>
+<p>Đối tác giao dịch, ví bạn chọn, Reown (WalletConnect) và nhà cung cấp mạng blockchain có thể nhận địa chỉ ví và dữ liệu giao dịch cần thiết. Việc chia sẻ khác cần có sự đồng ý hoặc căn cứ pháp lý.</p>
 <h3>Điều 6 (Quyền của người dùng)</h3>
-<p>Người dùng có thể yêu cầu truy cập, chỉnh sửa, xóa hoặc tạm ngừng xử lý dữ liệu cá nhân của mình bất cứ lúc nào.</p>
+<p>Bạn có thể gửi email yêu cầu xem, sửa, xóa hoặc hạn chế xử lý dữ liệu. Để xóa toàn bộ tài khoản, hãy dùng trang yêu cầu xóa tài khoản.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=vi">Yêu cầu xóa tài khoản</a><a href="../privacy.html?lang=vi">Xem toàn bộ chính sách quyền riêng tư</a></div>
 <h3>Điều 7 (Người phụ trách bảo vệ dữ liệu cá nhân)</h3>
-<ul>
-<li>Người phụ trách: Đội ngũ vận hành StablePay Labs</li>
-<li>Email: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Thời gian xử lý: trong vòng 7 ngày làm việc kể từ khi tiếp nhận</li>
-</ul>
+<p>Người phụ trách: Đội ngũ vận hành StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Chúng tôi phản hồi trong vòng 7 ngày làm việc kể từ khi nhận yêu cầu.</p>
 <h3>Điều 8 (Thay đổi chính sách xử lý dữ liệu cá nhân)</h3>
 <p>Chính sách xử lý dữ liệu cá nhân này được áp dụng kể từ ngày có hiệu lực, và mọi thay đổi sẽ được thông báo qua mục thông báo trước 7 ngày kể từ ngày áp dụng thay đổi.</p>
 </div>
 
-<div class="modal-body" id="privacy-body-fil" style="display: none;">
-<p class="modal-date">Petsa ng Pagkakabisa: Hunyo 17, 2025 · Huling In-update: Marso 26, 2026</p>
-<p class="modal-contact-email">Email sa pakikipag-ugnayan: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-fil" lang="fil" dir="ltr" style="display: none;">
+<p class="modal-date">Petsa ng Pagkakabisa: Hunyo 17, 2025 · Huling binago <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=fil">Hilinging burahin ang account</a><a href="../privacy.html?lang=fil">Buong patakaran sa pagkapribado</a></div>
 <h3>Artikulo 1 (Layunin ng Pagproseso ng Personal na Datos)</h3>
-<p>Pinoproseso ng StablePay (na tatawaging "Kumpanya") ang personal na datos para lamang sa mga sumusunod na layunin. Kung magbabago ang layunin, kukuha muna ng hiwalay na pahintulot.</p>
-<ul>
-<li>Pagpaparehistro at pamamahala ng miyembro (pag-link ng social login account)</li>
-<li>Pagbibigay ng serbisyo at pagproseso ng bayad</li>
-<li>Paghawak ng customer inquiry at reklamo</li>
-<li>Pagpapabuti ng serbisyo at pagbuo ng mga bagong serbisyo</li>
-</ul>
+<ul><li>Pagrehistro, pag-sign in, pagpapatunay at pagbawi ng account sa pamamagitan ng email o social login</li><li>Pagbibigay ng serbisyo at pagproseso ng bayad</li><li>Paghawak ng customer inquiry at reklamo</li><li>Pagpapabuti ng serbisyo at pagbuo ng mga bagong serbisyo</li></ul>
 <h3>Artikulo 2 (Mga Personal na Datos na Kinokolekta)</h3>
-<p>Tanging pinakamababang personal na datos na kailangan para sa pagbibigay ng serbisyo ang kokolektahin ng Kumpanya.</p>
-<ul>
-<li>Kinakailangan: Impormasyon ng social login account (email, nickname), device ID</li>
-<li>Opsyonal: Larawan ng profile</li>
-<li>Awtomatikong kinokolekta: Mga log ng paggamit ng app, access log, at mga tala ng transaksiyon sa pagbabayad</li>
-</ul>
+<ul><li>Ginagamit namin ang email, user ID, datos sa pagpapatunay at beripikasyon ng recovery PIN. Maaari ring gamitin ang pangalan o palayaw mula sa serbisyo sa pag-sign in at ang opsyonal na pangalan ng tindahan.</li><li>Ginagamit sa pagbabayad, settlement, resibo at refund ang address ng wallet, asset, network, halaga, oras, ID at katayuan ng transaksyon. Ginagamit ang detalye ng pagbili para sa subscription, mga order at pag-apruba para sa ipinagkatiwalang gawain, at mensahe para sa suporta.</li><li>Maaaring iproseso ang IP address, mga ID ng device at pag-install, log ng pag-access at paggamit at mga token ng abiso para sa operasyon, seguridad at mga abiso.</li></ul>
+<p>Gumagamit ang website ng Google Analytics para masukat ang mga pagbisita. Maaaring ipadala sa Google ang cookies, detalye ng browser, mga pahinang tiningnan at datos sa paggamit. Mapapamahalaan mo ang cookies sa browser.</p>
 <h3>Artikulo 3 (Panahon ng Pag-iingat)</h3>
-<ul>
-<li>Agad na buburahin kapag nag-withdraw ng membership (maliban kung kinakailangan ng batas)</li>
-<li>Mga rekord sa e-commerce: 5 taon</li>
-<li>Mga rekord ng reklamo ng consumer: 3 taon</li>
-</ul>
+<p>Pagkatapos ng pagpapatunay, buburahin namin ang StablePay account at kaugnay na datos, kabilang ang email, profile, mga link sa wallet at token ng abiso. Mananatili ang mga panlabas na wallet at social account.</p>
+<p>Agad na buburahin kapag nag-withdraw ng membership (maliban kung kinakailangan ng batas)</p>
+<p>Kung saklaw ng batas ng South Korea sa e-commerce, hiwalay naming itatago ang mga rekord ng kontrata, pagkansela, pagbabayad at paghahatid sa loob ng 5 taon at ng mga reklamo at alitan ng mamimili sa loob ng 3 taon. Buburahin ang mga ito pagkalipas ng nasabing panahon.</p>
+<p>Hindi mababago, mabubura o malilimitahan ng StablePay ang tagal ng pagtatago ng mga address ng wallet, halaga at ID ng transaksyon sa pampublikong blockchain.</p>
 <h3>Artikulo 4 (Private Key at Impormasyon ng Wallet)</h3>
-<p>Gumagana ang StablePay bilang isang Non-Custodial service.</p>
-<ul>
-<li>Ang private key ay nakaimbak lamang sa Android Keystore ng device ng user.</li>
-<li>Hindi kailanman ipinapadala sa server o iniingatan ng Kumpanya ang private key.</li>
-<li>Lahat ng transaksiyon ay isinasagawa lamang kapag direktang pinirmahan ng user.</li>
-<li>Ginagamit lamang ang camera para sa pag-scan ng QR code; walang larawang iniimbak o ipinapadala.</li>
-</ul>
+<p>Ikaw ang may kontrol sa mga private key sa iyong device. Pinoprotektahan ng Android Keystore ang mga key ng wallet sa app. Ginagamit ang camera sa pag-scan ng QR. Hindi ipinadadala sa server ng StablePay ang mga larawan nito o ang private key. Naka-encrypt ang koneksyon sa server gamit ang HTTPS o katulad nito.</p>
 <h3>Artikulo 5 (Pagbabahagi sa Third Party)</h3>
-<p>Hindi ibinibigay ng Kumpanya ang personal na impormasyon sa third party maliban sa mga sumusunod:</p>
-<ul>
-<li>Kapag may paunang pahintulot ang user</li>
-<li>Kapag hinihingi ng batas o legal na iniutos ng mga awtoridad sa imbestigasyon</li>
-</ul>
+<p>Gumagamit ang StablePay Labs ng Google Firebase para sa pagpapatunay, imbakan, pagproseso sa server, seguridad at abiso. Nakikipagpalitan kami ng datos ng account at pagpapatunay sa pinili mong serbisyo (Google, Kakao o Facebook) at ng beripikasyon ng subscription sa Google Play.</p>
+<p>Maaaring makita sa kahilingan sa pagbabayad o resibo ang pangalan at detalye sa pakikipag-ugnayan na ibinigay ng nagbebenta.</p>
+<p>Maaaring matanggap ng kabilang panig ng bayaran, napili mong wallet, Reown (WalletConnect) at mga provider ng blockchain network ang kinakailangang address ng wallet at datos ng transaksyon. Kailangan ng pahintulot o legal na batayan para sa ibang pagbabahagi.</p>
 <h3>Artikulo 6 (Mga Karapatan ng User)</h3>
-<p>Maaaring humiling ang user ng pag-access, pagwawasto, pagbura, o pansamantalang pagtigil sa pagproseso ng kanyang personal na impormasyon anumang oras sa pamamagitan ng email.</p>
+<p>Mag-email para hilinging makita, itama, burahin o limitahan ang pagproseso ng datos. Para burahin ang buong account, gamitin ang pahina ng paghiling ng pagbura.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=fil">Hilinging burahin ang account</a><a href="../privacy.html?lang=fil">Buong patakaran sa pagkapribado</a></div>
 <h3>Artikulo 7 (Privacy Officer)</h3>
-<ul>
-<li>Tagapamahala: StablePay Labs Operations Team</li>
-<li>Email: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Oras ng pagtugon: Sa loob ng 7 araw na may pasok</li>
-</ul>
+<p>Tagapamahala: StablePay Labs Operations Team<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Sasagot kami sa loob ng 7 araw ng trabaho mula sa pagtanggap ng kahilingan.</p>
 <h3>Artikulo 8 (Mga Pagbabago sa Patakaran)</h3>
 <p>Anumang pagbabago sa patakarang ito ay iaanunsiyo sa loob ng app notice board nang hindi bababa sa 7 araw bago ito magkabisa.</p>
 </div>
-<div class="modal-body" id="privacy-body-ar" style="display: none;">
-<p class="modal-date">ساري اعتبارًا من: 17 يونيو 2025 · آخر تحديث: 26 مارس 2026</p>
-<p class="modal-contact-email">البريد الإلكتروني للتواصل: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-ar" lang="ar" dir="rtl" style="display: none;">
+<p class="modal-date">ساري اعتبارًا من: 17 يونيو 2025 · آخر تحديث <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ar">طلب حذف الحساب</a><a href="../privacy.html?lang=ar">عرض سياسة الخصوصية كاملة</a></div>
 <h3>المادة 1 (الغرض من معالجة البيانات الشخصية)</h3>
-<p>تقوم StablePay (ويشار إليها فيما يلي بـ "الشركة") بمعالجة البيانات الشخصية فقط للأغراض التالية، وفي حال تغيير الغرض سيتم الحصول على موافقة منفصلة.</p>
-<ul>
-<li>تسجيل الأعضاء وإدارتهم (ربط حسابات تسجيل الدخول الاجتماعي)</li>
-<li>تقديم الخدمة ومعالجة المدفوعات</li>
-<li>الرد على الاستفسارات والشكاوى</li>
-<li>تحسين الخدمة وتطوير خدمات جديدة</li>
-</ul>
+<ul><li>التسجيل وتسجيل الدخول والتحقق واسترداد الحساب بالبريد الإلكتروني أو الحسابات الاجتماعية</li><li>تقديم الخدمة ومعالجة المدفوعات</li><li>الرد على الاستفسارات والشكاوى</li><li>تحسين الخدمة وتطوير خدمات جديدة</li></ul>
 <h3>المادة 2 (المعلومات الشخصية التي يتم جمعها)</h3>
-<p>تجمع الشركة الحد الأدنى من المعلومات الشخصية اللازمة لتقديم الخدمة.</p>
-<ul>
-<li>إلزامي: معلومات حساب تسجيل الدخول الاجتماعي (البريد الإلكتروني، الاسم المستعار)، ومعرّف الجهاز</li>
-<li>اختياري: صورة الملف الشخصي</li>
-<li>يتم جمعها تلقائيًا: سجلات استخدام التطبيق، سجلات الوصول، وسجلات معاملات الدفع</li>
-</ul>
+<ul><li>نستخدم عنوان البريد الإلكتروني ومعرّف المستخدم وبيانات المصادقة والتحقق من رمز PIN للاسترداد. وقد نعالج الاسم أو اللقب الوارد من مزود تسجيل الدخول واسم المتجر الذي تُدخله اختياريًا.</li><li>نستخدم عنوان المحفظة والأصل والشبكة والمبلغ والوقت ومعرّف المعاملة وحالتها للدفع والتسوية والإيصالات والاسترداد. نستخدم بيانات الشراء لتأكيد الاشتراك وسجلات الطلب والموافقة للمهام المفوضة والرسائل للدعم.</li><li>قد نعالج عنوان IP ومعرّفات الجهاز والتثبيت وسجلات الوصول والاستخدام ورموز الإشعارات لتشغيل الخدمة وتأمينها وإرسال الإشعارات.</li></ul>
+<p>يستخدم الموقع Google Analytics لقياس الزيارات. قد تُرسل ملفات تعريف الارتباط وبيانات المتصفح والصفحات التي تزورها وبيانات الاستخدام إلى Google. يمكنك إدارة ملفات تعريف الارتباط في متصفحك.</p>
 <h3>المادة 3 (فترة الاحتفاظ)</h3>
-<ul>
-<li>يتم الحذف فورًا عند إلغاء العضوية (ما لم يكن الاحتفاظ مطلوبًا بموجب القانون)</li>
-<li>سجلات التجارة الإلكترونية: 5 سنوات</li>
-<li>سجلات شكاوى المستهلكين: 3 سنوات</li>
-</ul>
+<p>بعد التحقق نحذف حساب StablePay وبياناته المرتبطة، بما فيها البريد الإلكتروني والملف الشخصي وروابط المحافظ ورموز الإشعارات. تظل المحافظ الخارجية والحسابات الاجتماعية دون تغيير.</p>
+<p>يتم الحذف فورًا عند إلغاء العضوية (ما لم يكن الاحتفاظ مطلوبًا بموجب القانون)</p>
+<p>عند انطباق قوانين التجارة الإلكترونية في كوريا الجنوبية، نحفظ بشكل منفصل سجلات العقود والإلغاء والدفع والتوريد لمدة 5 سنوات وسجلات شكاوى المستهلكين ومنازعاتهم لمدة 3 سنوات، ثم نحذفها بانتهاء المدة.</p>
+<p>لا يمكن لـ StablePay تعديل عناوين المحافظ والمبالغ ومعرّفات المعاملات المسجّلة على سلاسل الكتل العامة أو حذفها أو تحديد مدة بقائها.</p>
 <h3>المادة 4 (المفتاح الخاص ومعلومات المحفظة)</h3>
-<p>تعمل StablePay كخدمة غير احتجازية (Non-Custodial).</p>
-<ul>
-<li>يتم تخزين المفاتيح الخاصة فقط على جهاز المستخدم داخل Android Keystore.</li>
-<li>لا يتم إرسال المفاتيح الخاصة إلى الخوادم أو الاحتفاظ بها من قبل الشركة مطلقًا.</li>
-<li>لا يتم تنفيذ أي معاملة إلا بعد التوقيع المباشر من المستخدم.</li>
-<li>تُستخدم الكاميرا فقط لمسح رمز QR، ولا يتم تخزين أي صور أو إرسالها.</li>
-</ul>
+<p>تتحكم في مفاتيح محفظتك غير الاحتجازية على جهازك. يحمي Android Keystore مفاتيح محفظة التطبيق. تُستخدم الكاميرا لقراءة رموز QR ولا تُرسل صورها أو مفاتيحك الخاصة إلى خوادم StablePay. نستخدم اتصالات مشفرة مثل HTTPS.</p>
 <h3>المادة 5 (المشاركة مع أطراف ثالثة)</h3>
-<p>لا تقدم الشركة المعلومات الشخصية إلى أطراف ثالثة إلا في الحالات التالية:</p>
-<ul>
-<li>عند الحصول على موافقة مسبقة من المستخدم</li>
-<li>عند وجود متطلب قانوني أو طلب من جهة تحقيق مختصة</li>
-</ul>
+<p>تستخدم StablePay Labs خدمات Google Firebase للمصادقة والتخزين والمعالجة على الخادم والتحقق الأمني والإشعارات. نتبادل بيانات الحساب والمصادقة مع مزود الدخول الذي تختاره (Google أو Kakao أو Facebook) وبيانات التحقق من الاشتراك مع Google Play.</p>
+<p>قد يظهر اسم المتجر وبيانات الاتصال التي قدمها البائع في طلب الدفع أو الإيصال.</p>
+<p>قد يتلقى الطرف الآخر في الدفع والمحفظة المختارة وReown ‏(WalletConnect) ومزودو شبكات البلوك تشين عنوان المحفظة وبيانات المعاملة اللازمة لتنفيذ طلبك. يتطلب أي إفصاح آخر موافقة أو أساسًا قانونيًا.</p>
 <h3>المادة 6 (حقوق المستخدم)</h3>
-<p>يجوز للمستخدم طلب الوصول إلى معلوماته الشخصية أو تصحيحها أو حذفها أو تعليق معالجتها في أي وقت عبر البريد الإلكتروني.</p>
+<p>يمكنك مراسلتنا لطلب الاطلاع على بياناتك أو تصحيحها أو حذفها أو تقييد معالجتها. لحذف الحساب بأكمله استخدم صفحة طلب حذف الحساب.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ar">طلب حذف الحساب</a><a href="../privacy.html?lang=ar">عرض سياسة الخصوصية كاملة</a></div>
 <h3>المادة 7 (مسؤول حماية الخصوصية)</h3>
-<ul>
-<li>المسؤول: فريق عمليات StablePay Labs</li>
-<li>البريد الإلكتروني: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>مدة الرد: خلال 7 أيام عمل</li>
-</ul>
+<p>المسؤول: فريق عمليات StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>سنرد خلال 7 أيام عمل من استلام طلبك.</p>
 <h3>المادة 8 (تعديل السياسة)</h3>
 <p>سيتم الإعلان عن أي تغيير في هذه السياسة قبل 7 أيام على الأقل من سريانها عبر إشعارات التطبيق.</p>
 </div>
-<div class="modal-body" id="privacy-body-de" style="display: none;">
-<p class="modal-date">Gültig ab: 17. Juni 2025 · Letzte Aktualisierung: 26. März 2026</p>
-<p class="modal-contact-email">Kontakt-E-Mail: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-de" lang="de" dir="ltr" style="display: none;">
+<p class="modal-date">Gültig ab: 17. Juni 2025 · Letzte Aktualisierung <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=de">Kontolöschung beantragen</a><a href="../privacy.html?lang=de">Vollständige Datenschutzerklärung</a></div>
 <h3>Artikel 1 (Zweck der Datenverarbeitung)</h3>
-<p>StablePay (nachfolgend „das Unternehmen“) verarbeitet personenbezogene Daten ausschließlich zu den folgenden Zwecken. Ändert sich der Verarbeitungszweck, wird – soweit gesetzlich erforderlich – eine gesonderte Einwilligung eingeholt.</p>
-<ul>
-<li>Mitgliedsregistrierung und -verwaltung (Verknüpfung von Social-Login-Konten)</li>
-<li>Bereitstellung des Dienstes und Zahlungsabwicklung</li>
-<li>Bearbeitung von Kundenanfragen und Beschwerden</li>
-<li>Verbesserung des Dienstes und Entwicklung neuer Services</li>
-</ul>
+<ul><li>Registrierung, Anmeldung, Verifizierung und Kontowiederherstellung per E-Mail oder Social Login</li><li>Bereitstellung des Dienstes und Zahlungsabwicklung</li><li>Bearbeitung von Kundenanfragen und Beschwerden</li><li>Verbesserung des Dienstes und Entwicklung neuer Services</li></ul>
 <h3>Artikel 2 (Erhobene Daten)</h3>
-<p>Das Unternehmen erhebt nur die Daten, die für die Bereitstellung des Dienstes erforderlich sind.</p>
-<ul>
-<li>Pflichtangaben: Social-Login-Informationen (E-Mail-Adresse, Anzeigename), Geräte-ID</li>
-<li>Optionale Angaben: Profilbild</li>
-<li>Automatisch erhobene Daten: App-Nutzungsprotokolle, Zugriffsprotokolle, Aufzeichnungen zu Zahlungstransaktionen</li>
-</ul>
+<ul><li>Wir verarbeiten E-Mail-Adresse, Benutzer-ID, Authentifizierungsdaten und Prüfdaten der Wiederherstellungs-PIN. Hinzukommen können der Name oder Spitzname vom Anmeldedienst und der freiwillig angegebene Geschäftsname.</li><li>Für Zahlungen, Abrechnung, Belege und Erstattungen nutzen wir Wallet-Adresse, Token, Netzwerk, Betrag, Zeitpunkt, Transaktions-ID und Status. Wir nutzen Kaufdaten zur Aboprüfung, Bestellungen und Freigaben für delegierte Aufgaben und Anfragen für den Support.</li><li>Für Betrieb, Sicherheit und Benachrichtigungen können wir IP-Adressen, Geräte- und Installationskennungen, Zugriffs- und Nutzungsprotokolle sowie Benachrichtigungstoken verarbeiten.</li></ul>
+<p>Die Website misst Besuche mit Google Analytics. Cookies, Browserdaten, Seitenaufrufe und Nutzungsdaten können an Google übermittelt werden. Cookies verwalten Sie in Ihrem Browser.</p>
 <h3>Artikel 3 (Speicher- und Nutzungsdauer)</h3>
-<ul>
-<li>Löschung nach Beendigung der Mitgliedschaft, sofern keine gesetzliche Aufbewahrungspflicht besteht</li>
-<li>Aufzeichnungen zum elektronischen Geschäftsverkehr: 5 Jahre</li>
-<li>Aufzeichnungen zu Verbraucherbeschwerden: 3 Jahre</li>
-</ul>
+<p>Nach der Prüfung löschen wir Ihr StablePay-Konto und zugehörige Daten wie E-Mail-Adresse, Profil, Wallet-Verknüpfungen und Benachrichtigungstoken. Externe Wallets und soziale Konten bleiben bestehen.</p>
+<p>Löschung nach Beendigung der Mitgliedschaft, sofern keine gesetzliche Aufbewahrungspflicht besteht</p>
+<p>Soweit südkoreanisches E-Commerce-Recht gilt, bewahren wir Vertrags-, Widerrufs-, Zahlungs- und Liefernachweise 5 Jahre und Unterlagen zu Verbraucherbeschwerden und Streitfällen 3 Jahre getrennt auf. Danach löschen wir sie.</p>
+<p>StablePay kann die auf öffentlichen Blockchains gespeicherten Wallet-Adressen, Beträge und Transaktions-IDs weder ändern noch löschen und deren Speicherdauer nicht begrenzen.</p>
 <h3>Artikel 4 (Private Keys und Wallet-Informationen)</h3>
-<p>StablePay wird als Non-Custodial-Service betrieben.</p>
-<ul>
-<li>Private Keys werden ausschließlich im Android Keystore auf dem Gerät des Nutzers gespeichert.</li>
-<li>Private Keys werden niemals an Server übertragen oder vom Unternehmen verwahrt.</li>
-<li>Alle Transaktionen werden nur ausgeführt, wenn der Nutzer sie selbst direkt signiert.</li>
-<li>Die Kamera wird ausschließlich zum Scannen von QR-Codes verwendet; es werden keine Bilder gespeichert oder übertragen.</li>
-</ul>
+<p>Sie verwalten Ihre privaten Schlüssel auf Ihrem Gerät. Android Keystore schützt die Schlüssel der integrierten Wallet. Die Kamera liest QR-Codes. Kamerabilder und private Schlüssel werden nicht an StablePay-Server gesendet. Die Serverkommunikation erfolgt verschlüsselt, etwa über HTTPS.</p>
 <h3>Artikel 5 (Weitergabe an Dritte)</h3>
-<p>Das Unternehmen gibt personenbezogene Daten grundsätzlich nicht an Dritte weiter, außer in den folgenden Fällen:</p>
-<ul>
-<li>wenn der Nutzer zuvor ausdrücklich eingewilligt hat</li>
-<li>wenn dies gesetzlich vorgeschrieben ist oder von Ermittlungsbehörden verlangt wird</li>
-</ul>
+<p>StablePay Labs nutzt Google Firebase für Authentifizierung, Speicherung, Serververarbeitung, Sicherheitsprüfungen und Benachrichtigungen. Mit dem gewählten Anmeldedienst (Google, Kakao oder Facebook) tauschen wir Konto- und Anmeldedaten aus, mit Google Play Daten zur Aboprüfung.</p>
+<p>Zahlungsanfragen oder Belege können den angegebenen Geschäftsnamen und die Kontaktdaten des Verkäufers enthalten.</p>
+<p>Zahlungspartner, ausgewählte Wallets, Reown (WalletConnect) und Blockchain-Netzwerkanbieter können die erforderlichen Wallet-Adressen und Transaktionsdaten erhalten. Jede weitere Offenlegung erfordert eine Einwilligung oder eine Rechtsgrundlage.</p>
 <h3>Artikel 6 (Rechte der Nutzer)</h3>
-<p>Nutzer können jederzeit per E-Mail Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung ihrer personenbezogenen Daten verlangen.</p>
+<p>Sie können per E-Mail Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung beantragen. Für die Löschung des gesamten Kontos nutzen Sie die Seite zur Kontolöschung.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=de">Kontolöschung beantragen</a><a href="../privacy.html?lang=de">Vollständige Datenschutzerklärung</a></div>
 <h3>Artikel 7 (Datenschutzkontakt)</h3>
-<ul>
-<li>Kontaktstelle: StablePay Labs Operations Team</li>
-<li>E-Mail: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Antwortzeit: Innerhalb von 7 Werktagen</li>
-</ul>
+<p>Kontaktstelle: StablePay Labs Operations Team<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Wir antworten innerhalb von 7 Werktagen nach Eingang der Anfrage.</p>
 <h3>Artikel 8 (Änderung dieser Richtlinie)</h3>
 <p>Änderungen dieser Richtlinie werden mindestens 7 Tage vor ihrem Inkrafttreten über Hinweise in der App bekannt gegeben.</p>
 </div>
 
-<div class="modal-body" id="privacy-body-fr" style="display: none;">
-<p class="modal-date">Entrée en vigueur : 17 juin 2025 · Dernière mise à jour : 26 mars 2026</p>
-<p class="modal-contact-email">E-mail de contact: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-fr" lang="fr" dir="ltr" style="display: none;">
+<p class="modal-date">Entrée en vigueur : 17 juin 2025 · Dernière mise à jour <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=fr">Demander la suppression du compte</a><a href="../privacy.html?lang=fr">Consulter la politique complète</a></div>
 <h3>Article 1 (Finalité du traitement des données personnelles)</h3>
-<p>StablePay (ci-après la « Société ») traite les données personnelles aux seules fins suivantes. Les données traitées ne sont pas utilisées à d'autres fins et, en cas de modification de la finalité, les mesures nécessaires seront prises conformément à la législation applicable, notamment par l'obtention d'un consentement séparé.</p>
-<ul>
-<li>Inscription et gestion des membres (y compris la liaison avec les comptes de connexion sociale)</li>
-<li>Fourniture du service et traitement des paiements</li>
-<li>Réponse aux demandes des clients et traitement des réclamations</li>
-<li>Amélioration du service et développement de nouvelles fonctionnalités</li>
-</ul>
+<ul><li>Inscription, connexion, vérification et récupération du compte par e-mail ou via un réseau social</li><li>Fourniture du service et traitement des paiements</li><li>Réponse aux demandes des clients et traitement des réclamations</li><li>Amélioration du service et développement de nouvelles fonctionnalités</li></ul>
 <h3>Article 2 (Données personnelles collectées)</h3>
-<p>La Société collecte le minimum de données personnelles nécessaires à la fourniture du service.</p>
-<ul>
-<li>Données obligatoires : informations du compte de connexion sociale (adresse e-mail, pseudonyme), informations d'identification de l'appareil</li>
-<li>Données facultatives : image de profil</li>
-<li>Données collectées automatiquement : historique d'utilisation de l'application, journaux de connexion, historique des transactions de paiement</li>
-</ul>
+<ul><li>Nous utilisons votre e-mail, votre identifiant, vos données d’authentification et les données de vérification du PIN de récupération. Nous pouvons aussi traiter le nom ou pseudonyme transmis par votre fournisseur de connexion et le nom de boutique facultatif.</li><li>Les paiements, règlements, reçus et remboursements utilisent les adresses de portefeuille, l’actif, le réseau, le montant, la date, l’identifiant et le statut de la transaction. Les achats servent à vérifier les abonnements, les commandes et autorisations à gérer les tâches déléguées, et les messages à vous assister.</li><li>Pour le fonctionnement, la sécurité et les notifications, nous pouvons traiter l’adresse IP, les identifiants d’appareil et d’installation, les journaux d’accès et d’utilisation et les jetons de notification.</li></ul>
+<p>Ce site utilise Google Analytics pour mesurer les visites. Des cookies, des informations sur le navigateur, les pages consultées et les données d’utilisation peuvent être transmis à Google. Vous pouvez gérer les cookies dans votre navigateur.</p>
 <h3>Article 3 (Durée de conservation et d'utilisation)</h3>
-<ul>
-<li>Suppression immédiate lors de la résiliation du compte (sauf conservation requise par la loi)</li>
-<li>Documents liés au commerce électronique : 5 ans</li>
-<li>Documents relatifs aux réclamations des consommateurs et au traitement des litiges : 3 ans</li>
-</ul>
+<p>Après vérification, nous supprimons votre compte StablePay et les données associées, dont votre adresse e-mail, votre profil, les liens vers vos portefeuilles et les jetons de notification. Vos portefeuilles externes et comptes sociaux restent intacts.</p>
+<p>Suppression immédiate lors de la résiliation du compte (sauf conservation requise par la loi)</p>
+<p>Si la réglementation sud-coréenne du commerce électronique s’applique, les justificatifs de contrat, rétractation, paiement et livraison sont conservés séparément pendant 5 ans et les dossiers de réclamation ou litige pendant 3 ans. Nous les supprimons ensuite.</p>
+<p>StablePay ne peut ni modifier ni effacer les adresses de portefeuille, montants et identifiants de transaction inscrits sur une blockchain publique, ni limiter leur durée de conservation.</p>
 <h3>Article 4 (Clé privée et informations de portefeuille)</h3>
-<p>StablePay fonctionne selon une architecture non dépositaire (Non-Custodial).</p>
-<ul>
-<li>La clé privée est stockée uniquement dans l'Android Keystore de l'appareil de l'utilisateur.</li>
-<li>La clé privée n'est ni transmise au serveur ni conservée par la Société.</li>
-<li>Toute transaction n'est exécutée qu'après signature directe par l'utilisateur.</li>
-<li>La caméra est utilisée uniquement pour le scan des codes QR et aucune image n'est enregistrée ni transmise.</li>
-</ul>
+<p>Vous gérez vos clés privées sur votre appareil. Android Keystore protège les clés du portefeuille intégré. La caméra lit les codes QR. Ni les images ni les clés privées ne sont transmises aux serveurs de StablePay. Les échanges avec les serveurs sont chiffrés, notamment via HTTPS.</p>
 <h3>Article 5 (Communication à des tiers)</h3>
-<p>En principe, la Société ne communique pas les données personnelles des utilisateurs à des tiers.</p>
-<ul>
-<li>Lorsque l'utilisateur a donné son consentement préalable</li>
-<li>Lorsque la loi l'exige ou lorsqu'une autorité d'enquête en fait la demande</li>
-</ul>
+<p>StablePay Labs utilise Google Firebase pour l’authentification, le stockage, le traitement serveur, les contrôles de sécurité et les notifications. Nous échangeons les données de compte et d’authentification avec le service choisi (Google, Kakao ou Facebook) et les données de vérification des abonnements avec Google Play.</p>
+<p>Les demandes de paiement ou les reçus peuvent afficher le nom du commerce et les coordonnées fournis par le vendeur.</p>
+<p>L’autre partie au paiement, le portefeuille choisi, Reown (WalletConnect) et les opérateurs de réseaux blockchain peuvent recevoir les adresses et données de transaction nécessaires. Les autres communications exigent un consentement ou une base légale.</p>
 <h3>Article 6 (Droits de l'utilisateur)</h3>
-<p>L'utilisateur peut à tout moment demander l'accès, la rectification, la suppression ou la suspension du traitement de ses données personnelles.</p>
+<p>Écrivez-nous pour demander l’accès, la rectification, l’effacement ou la limitation du traitement. Pour supprimer tout le compte, utilisez la page de demande de suppression.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=fr">Demander la suppression du compte</a><a href="../privacy.html?lang=fr">Consulter la politique complète</a></div>
 <h3>Article 7 (Responsable de la protection des données)</h3>
-<ul>
-<li>Responsable : Équipe des opérations de StablePay Labs</li>
-<li>E-mail : <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Délai de traitement : dans les 7 jours ouvrables suivant la réception</li>
-</ul>
+<p>Responsable : Équipe des opérations de StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Nous répondons dans les 7 jours ouvrés suivant la réception de votre demande.</p>
 <h3>Article 8 (Modification de la politique de confidentialité)</h3>
 <p>La présente politique de confidentialité s'applique à compter de sa date d'entrée en vigueur. En cas de modification, un avis sera publié au moins 7 jours avant son application.</p>
 </div>
-<div class="modal-body" id="privacy-body-hi" style="display: none;">
-<p class="modal-date">प्रभावी दिनांक: 17 जून 2025 · अंतिम अद्यतन: 26 मार्च 2026</p>
-<p class="modal-contact-email">संपर्क ईमेल: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-hi" lang="hi" dir="ltr" style="display: none;">
+<p class="modal-date">प्रभावी दिनांक: 17 जून 2025 · अंतिम अपडेट <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=hi">खाता हटाने का अनुरोध</a><a href="../privacy.html?lang=hi">पूरी निजता नीति देखें</a></div>
 <h3>अनुच्छेद 1 (व्यक्तिगत डेटा प्रसंस्करण का उद्देश्य)</h3>
-<p>StablePay (इसके बाद “कंपनी”) व्यक्तिगत डेटा को केवल निम्न उद्देश्यों के लिए संसाधित करती है। यदि उद्देश्य बदलता है, तो अलग से सहमति प्राप्त की जाएगी।</p>
-<ul>
-<li>सदस्य पंजीकरण और प्रबंधन (सोशल लॉगिन खाता लिंकिंग सहित)</li>
-<li>सेवा प्रदान करना और भुगतान अनुरोध/प्रसंस्करण</li>
-<li>ग्राहक सहायता, शिकायत निपटान और पूछताछ का उत्तर</li>
-<li>सेवा सुधार, सुरक्षा प्रबंधन और नई सेवाओं का विकास</li>
-</ul>
+<ul><li>ईमेल या सोशल लॉगिन से रजिस्ट्रेशन, साइन इन, पहचान की पुष्टि और खाता वापस पाना</li><li>सेवा प्रदान करना और भुगतान अनुरोध/प्रसंस्करण</li><li>ग्राहक सहायता, शिकायत निपटान और पूछताछ का उत्तर</li><li>सेवा सुधार, सुरक्षा प्रबंधन और नई सेवाओं का विकास</li></ul>
 <h3>अनुच्छेद 2 (संग्रहित व्यक्तिगत डेटा)</h3>
-<ul>
-<li>आवश्यक: सोशल लॉगिन खाता जानकारी (ईमेल, उपनाम), डिवाइस आईडी</li>
-<li>वैकल्पिक: प्रोफ़ाइल छवि</li>
-<li>स्वतः संग्रहित: ऐप उपयोग लॉग, एक्सेस लॉग, भुगतान लेनदेन रिकॉर्ड</li>
-</ul>
+<ul><li>हम ईमेल पता, यूज़र आईडी, प्रमाणीकरण और रिकवरी PIN के सत्यापन से जुड़ा डेटा इस्तेमाल करते हैं। लॉगिन सेवा से मिला नाम या उपनाम और आपकी इच्छा से दर्ज दुकान का नाम भी इस्तेमाल हो सकता है।</li><li>भुगतान, निपटान, रसीद और रिफ़ंड के लिए वॉलेट पता, टोकन, नेटवर्क, रकम, समय, लेनदेन आईडी और स्थिति का उपयोग होता है। सदस्यता की जाँच के लिए खरीदारी का विवरण, सौंपे गए काम के लिए ऑर्डर व मंज़ूरी के रिकॉर्ड और सहायता के लिए संदेश इस्तेमाल होते हैं।</li><li>सेवा के संचालन, सुरक्षा और सूचनाओं के लिए IP पता, डिवाइस और इंस्टॉलेशन आईडी, एक्सेस व उपयोग लॉग और सूचना टोकन का उपयोग हो सकता है।</li></ul>
+<p>यह वेबसाइट विज़िट मापने के लिए Google Analytics का उपयोग करती है। कुकी, ब्राउज़र, देखे गए पेज और उपयोग की जानकारी Google को भेजी जा सकती है। कुकी ब्राउज़र में प्रबंधित की जा सकती हैं।</p>
 <h3>अनुच्छेद 3 (संग्रहण अवधि)</h3>
-<ul>
-<li>सदस्यता समाप्त होने पर तुरंत हटाया जाएगा (जब तक कानून द्वारा आवश्यक न हो)</li>
-<li>ई-कॉमर्स रिकॉर्ड: 5 वर्ष</li>
-<li>उपभोक्ता शिकायत रिकॉर्ड: 3 वर्ष</li>
-</ul>
+<p>पुष्टि के बाद हम आपका StablePay खाता और उससे जुड़ा डेटा हटा देंगे। इसमें ईमेल पता, प्रोफ़ाइल, वॉलेट लिंक और सूचना टोकन शामिल हैं। बाहरी वॉलेट और सोशल मीडिया खातों पर असर नहीं पड़ेगा।</p>
+<p>सदस्यता समाप्त होने पर तुरंत हटाया जाएगा (जब तक कानून द्वारा आवश्यक न हो)</p>
+<p>दक्षिण कोरिया के ई-कॉमर्स नियम लागू होने पर अनुबंध, रद्दीकरण, भुगतान और आपूर्ति के रिकॉर्ड 5 साल और उपभोक्ता शिकायतों व विवादों के रिकॉर्ड 3 साल अलग रखे जाते हैं। अवधि पूरी होने पर हम इन्हें हटा देते हैं।</p>
+<p>सार्वजनिक ब्लॉकचेन पर दर्ज वॉलेट पते, रकम और लेनदेन आईडी को StablePay बदल या हटा नहीं सकता और उनके संग्रह की अवधि तय नहीं कर सकता।</p>
 <h3>अनुच्छेद 4 (निजी कुंजी और वॉलेट जानकारी)</h3>
-<p>StablePay एक Non-Custodial सेवा के रूप में संचालित होता है।</p>
-<ul>
-<li>निजी कुंजियाँ केवल उपयोगकर्ता के डिवाइस के Android Keystore में संग्रहीत होती हैं।</li>
-<li>निजी कुंजियाँ कभी भी सर्वर पर प्रेषित नहीं की जातीं और कंपनी के पास नहीं रहतीं।</li>
-<li>सभी लेनदेन केवल उपयोगकर्ता के प्रत्यक्ष हस्ताक्षर के बाद ही निष्पादित होते हैं।</li>
-<li>कैमरा केवल QR कोड स्कैनिंग के लिए उपयोग होता है; कोई छवि संग्रहीत या प्रेषित नहीं की जाती।</li>
-</ul>
+<p>अपने डिवाइस पर निजी कुंजियाँ आपके नियंत्रण में रहती हैं। Android Keystore ऐप के वॉलेट की कुंजियों की सुरक्षा करता है। कैमरा QR कोड पढ़ता है। तस्वीरें और निजी कुंजियाँ StablePay के सर्वर पर नहीं भेजी जातीं। सर्वर से कनेक्शन HTTPS जैसी तकनीक से एन्क्रिप्ट किए जाते हैं।</p>
 <h3>अनुच्छेद 5 (तृतीय पक्ष को डेटा प्रदान करना)</h3>
-<p>कंपनी निम्न परिस्थितियों को छोड़कर व्यक्तिगत डेटा किसी तृतीय पक्ष को प्रदान नहीं करती:</p>
-<ul>
-<li>जब उपयोगकर्ता ने पूर्व सहमति दी हो</li>
-<li>जब कानून द्वारा आवश्यक हो या जांच प्राधिकरण द्वारा अनुरोध किया गया हो</li>
-</ul>
+<p>StablePay Labs प्रमाणीकरण, भंडारण, सर्वर पर प्रोसेसिंग, सुरक्षा जाँच और सूचनाओं के लिए Google Firebase का उपयोग करता है। हम चुनी गई लॉगिन सेवा (Google, Kakao या Facebook) के साथ खाता और प्रमाणीकरण डेटा तथा Google Play के साथ सदस्यता सत्यापन डेटा का आदान-प्रदान करते हैं।</p>
+<p>भुगतान अनुरोध या रसीद में विक्रेता का दिया दुकान का नाम और संपर्क विवरण दिख सकता है।</p>
+<p>भुगतान के दूसरे पक्ष, चुने हुए वॉलेट, Reown (WalletConnect) और ब्लॉकचेन नेटवर्क प्रदाताओं को ज़रूरी वॉलेट पते और लेनदेन डेटा मिल सकते हैं। अन्य साझाकरण के लिए सहमति या कानूनी आधार चाहिए।</p>
 <h3>अनुच्छेद 6 (उपयोगकर्ता के अधिकार)</h3>
-<p>उपयोगकर्ता किसी भी समय ईमेल या आधिकारिक समर्थन चैनल के माध्यम से अपनी व्यक्तिगत डेटा तक पहुंच, संशोधन, विलोपन या प्रसंस्करण निलंबन का अनुरोध कर सकते हैं।</p>
+<p>डेटा देखने, ठीक करने, हटाने या उसकी प्रोसेसिंग सीमित करने के लिए ईमेल करें। पूरा खाता हटाने के लिए खाता हटाने के अनुरोध वाला पेज खोलें।</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=hi">खाता हटाने का अनुरोध</a><a href="../privacy.html?lang=hi">पूरी निजता नीति देखें</a></div>
 <h3>अनुच्छेद 7 (गोपनीयता संपर्क)</h3>
-<ul>
-<li>प्रभारी: StablePay Labs Operations Team</li>
-<li>ईमेल: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>उत्तर समय: 7 कार्यदिवसों के भीतर</li>
-</ul>
+<p>प्रभारी: StablePay Labs Operations Team<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>अनुरोध मिलने के 7 कार्यदिवसों के भीतर हम जवाब देंगे।</p>
 <h3>अनुच्छेद 8 (नीति में परिवर्तन)</h3>
 <p>इस नीति में परिवर्तन प्रभावी होने से कम से कम 7 दिन पहले ऐप नोटिस बोर्ड के माध्यम से घोषित किए जाएंगे।</p>
 </div>
-<div class="modal-body" id="privacy-body-ru" style="display: none;">
-<p class="modal-date">Дата вступления в силу: 17 июня 2025 г. · Последнее обновление: 26 марта 2026 г.</p>
-<p class="modal-contact-email">Контактный e-mail: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-ru" lang="ru" dir="ltr" style="display: none;">
+<p class="modal-date">Дата вступления в силу: 17 июня 2025 г. · Последнее обновление <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ru">Запрос на удаление аккаунта</a><a href="../privacy.html?lang=ru">Полная политика конфиденциальности</a></div>
 <h3>Статья 1 (Цель обработки персональных данных)</h3>
-<p>StablePay (далее — «Компания») обрабатывает персональные данные исключительно в следующих целях. В случае изменения цели обработки Компания отдельно запрашивает согласие пользователя.</p>
-<ul>
-<li>Регистрация и управление участниками (включая привязку аккаунтов через социальный вход)</li>
-<li>Предоставление сервиса и обработка/подтверждение платёжных запросов</li>
-<li>Поддержка клиентов, обработка жалоб и ответов на запросы</li>
-<li>Улучшение сервиса, управление безопасностью и разработка новых функций</li>
-</ul>
+<ul><li>Регистрация, вход, проверка личности и восстановление аккаунта через почту или социальные сети</li><li>Предоставление сервиса и обработка/подтверждение платёжных запросов</li><li>Поддержка клиентов, обработка жалоб и ответов на запросы</li><li>Улучшение сервиса, управление безопасностью и разработка новых функций</li></ul>
 <h3>Статья 2 (Собираемые персональные данные)</h3>
-<ul>
-<li>Обязательные: данные аккаунта для социального входа (email, никнейм), идентификатор устройства</li>
-<li>Необязательные: изображение профиля</li>
-<li>Автоматически собираемые: журналы использования приложения, журналы доступа, записи платёжных транзакций</li>
-</ul>
+<ul><li>Мы используем электронную почту, идентификатор пользователя, данные аутентификации и проверки PIN-кода восстановления. Мы также можем обрабатывать имя или псевдоним от сервиса входа и название магазина, указанное по желанию.</li><li>Для платежей, расчётов, квитанций и возвратов нужны адреса кошельков, актив, сеть, сумма, время, идентификатор и статус операции. Данные покупок нужны для проверки подписок, заказы и подтверждения для делегированных задач, сообщения для ответов на обращения.</li><li>Для работы и защиты сервиса и отправки уведомлений мы можем обрабатывать IP-адреса, идентификаторы устройств и установок, журналы доступа и использования, токены уведомлений.</li></ul>
+<p>Сайт использует Google Analytics для анализа посещений. В Google могут передаваться файлы cookie, данные браузера, сведения о просмотренных страницах и использовании сайта. Настройки cookie доступны в браузере.</p>
 <h3>Статья 3 (Срок хранения)</h3>
-<ul>
-<li>Удаляются сразу после прекращения членства, если иное не требуется законом</li>
-<li>Записи электронной коммерции: 5 лет</li>
-<li>Записи по жалобам потребителей: 3 года</li>
-</ul>
+<p>После проверки мы удаляем аккаунт StablePay и связанные данные, включая адрес почты, профиль, привязки кошельков и токены уведомлений. Внешние кошельки и аккаунты в социальных сетях сохраняются.</p>
+<p>Удаляются сразу после прекращения членства, если иное не требуется законом</p>
+<p>Если применимы нормы Республики Корея об электронной торговле, записи о договорах, отказах, платежах и поставках хранятся отдельно 5 лет, о жалобах и спорах потребителей — 3 года. По истечении сроков мы их удаляем.</p>
+<p>StablePay не может изменить, удалить или ограничить срок хранения адресов кошельков, сумм и идентификаторов транзакций, записанных в публичном блокчейне.</p>
 <h3>Статья 4 (Приватный ключ и данные кошелька)</h3>
-<p>StablePay работает как non-custodial сервис.</p>
-<ul>
-<li>Приватные ключи хранятся только в Android Keystore на устройстве пользователя.</li>
-<li>Приватные ключи никогда не передаются на сервер и не хранятся Компанией.</li>
-<li>Все транзакции выполняются только после прямой подписи пользователя.</li>
-<li>Камера используется только для сканирования QR-кода; изображения не сохраняются и не передаются.</li>
-</ul>
+<p>Вы контролируете закрытые ключи на своём устройстве. Ключи встроенного кошелька защищает Android Keystore. Камера считывает QR-коды. Изображения и закрытые ключи не отправляются на серверы StablePay. Для связи с серверами используются зашифрованные соединения, например HTTPS.</p>
 <h3>Статья 5 (Передача третьим лицам)</h3>
-<p>Компания не передаёт персональные данные третьим лицам, кроме следующих случаев:</p>
-<ul>
-<li>Когда пользователь заранее дал согласие</li>
-<li>Когда это требуется законом или по запросу компетентного органа</li>
-</ul>
+<p>StablePay Labs использует Google Firebase для аутентификации, хранения, серверной обработки, проверки безопасности и уведомлений. Мы обмениваемся данными аккаунта и аутентификации с выбранным сервисом входа (Google, Kakao или Facebook), а данными проверки подписки с Google Play.</p>
+<p>В запросах на оплату или квитанциях могут быть указаны название магазина и контактные данные, предоставленные продавцом.</p>
+<p>Контрагент, выбранный кошелёк, Reown (WalletConnect) и операторы блокчейн-сетей могут получать необходимые адреса кошельков и данные операций. Для иных случаев передачи требуется согласие или законное основание.</p>
 <h3>Статья 6 (Права пользователя)</h3>
-<p>Пользователь может в любое время запросить доступ, исправление, удаление или приостановку обработки своих персональных данных через email или официальный канал поддержки.</p>
+<p>По электронной почте можно запросить доступ, исправление, удаление или ограничение обработки данных. Для удаления всего аккаунта используйте страницу запроса на удаление.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=ru">Запрос на удаление аккаунта</a><a href="../privacy.html?lang=ru">Полная политика конфиденциальности</a></div>
 <h3>Статья 7 (Контакт по вопросам персональных данных)</h3>
-<ul>
-<li>Контактное подразделение: StablePay Labs Operations Team</li>
-<li>Email: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Срок ответа: в течение 7 рабочих дней</li>
-</ul>
+<p>Контактное подразделение: StablePay Labs Operations Team<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Мы ответим в течение 7 рабочих дней после получения запроса.</p>
 <h3>Статья 8 (Изменение политики)</h3>
 <p>Изменения в настоящей политике публикуются через раздел объявлений в приложении не менее чем за 7 дней до даты вступления в силу.</p>
 </div>
-<div class="modal-body" id="privacy-body-en" style="display: block;">
-<p class="modal-date">Effective: June 17, 2025 · Last Updated: March 26, 2026</p>
-<p class="modal-contact-email">Contact email: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-en" lang="en" dir="ltr" style="display: block;">
+<p class="modal-date">Effective June 17, 2025 · Last updated <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=en">Request account deletion</a><a href="../privacy.html?lang=en">View the full privacy policy</a></div>
 <h3>Article 1 (Purpose of Processing Personal Information)</h3>
-<p>StablePay (the "Company") processes personal information only for the following purposes. If the purpose changes, separate consent will be obtained where required.</p>
-<ul>
-<li>Member registration and management (social login account linking)</li>
-<li>Service provision and payment processing</li>
-<li>Customer inquiry and complaint handling</li>
-<li>Service improvement and new service development</li>
-</ul>
+<ul><li>Registration, sign-in, identity checks and account recovery using email or social login</li><li>Service provision and payment processing</li><li>Customer inquiry and complaint handling</li><li>Service improvement and new service development</li></ul>
 <h3>Article 2 (Personal Information Collected)</h3>
-<p>The Company collects only the minimum personal information necessary to provide the service.</p>
-<ul>
-<li>Required: Social login account info (email, nickname), device ID</li>
-<li>Optional: Profile image</li>
-<li>Auto-collected: App usage logs, access logs, payment transaction records</li>
-</ul>
+<ul><li>We use your email address, user ID, authentication details and recovery PIN verification data. We may also process the name or nickname provided by your sign-in service and any store name you choose to enter.</li><li>Payments, settlement, receipts and refunds use wallet addresses, asset, network, amount, time, transaction ID and status. We use purchase details to verify subscriptions, order and approval records for delegated tasks, and messages to answer support requests.</li><li>We may process IP addresses, device and installation identifiers, access and usage logs and notification tokens to operate and secure the service and deliver notifications.</li></ul>
+<p>This website uses Google Analytics to measure visits. Cookies, browser information, page views and usage data may be sent to Google. You can manage cookies in your browser.</p>
 <h3>Article 3 (Retention Period)</h3>
-<ul>
-<li>Deleted promptly upon account deletion or membership withdrawal (unless retention is required by law)</li>
-<li>E-commerce records: 5 years</li>
-<li>Consumer complaint records: 3 years</li>
-</ul>
+<p>After verifying ownership, we delete your StablePay account and associated data, including your email address, profile, wallet links and notification tokens. Your external wallets and social accounts remain unchanged.</p>
+<p>Deleted promptly upon account deletion or membership withdrawal (unless retention is required by law)</p>
+<p>Where South Korean e-commerce rules apply, we keep records of contracts, cancellations, payments and supply for 5 years and consumer complaint or dispute records for 3 years. We store them separately and delete them when those periods end.</p>
+<p>StablePay cannot alter, erase or set a retention limit for wallet addresses, amounts and transaction IDs already recorded on public blockchains.</p>
 <h3>Article 4 (Private Key &amp; Wallet Information)</h3>
-<p>StablePay operates as a non-custodial service.</p>
-<ul>
-<li>Private keys are stored only in the user's device Android Keystore.</li>
-<li>Private keys are never transmitted to servers or held by the Company.</li>
-<li>All transactions are executed only when the user directly signs.</li>
-<li>The camera is used only for QR code scanning; no images are stored or transmitted.</li>
-</ul>
+<p>You control the keys to your non-custodial wallet on your device. Android Keystore protects in-app wallet keys. We do not send private keys or QR camera images to StablePay servers. The camera reads QR codes. We use encrypted connections such as HTTPS for server traffic.</p>
 <h3>Article 5 (Third-Party Sharing)</h3>
-<p>The Company does not provide personal information to third parties except in the following cases:</p>
-<ul>
-<li>When the user has given prior consent</li>
-<li>When required by law or requested by investigative authorities</li>
-</ul>
+<p>StablePay Labs uses Google Firebase for authentication, storage, server processing, security checks and notifications. We exchange account and authentication data with your chosen sign-in provider (Google, Kakao or Facebook) and subscription verification data with Google Play.</p>
+<p>Payment requests or receipts may show the business name and contact details provided by the seller.</p>
+<p>Payment counterparties, your chosen wallet, Reown (WalletConnect) and blockchain network providers may receive wallet addresses and transaction data needed for your request. Other disclosures require consent or a legal basis.</p>
 <h3>Article 6 (User Rights)</h3>
-<p>Users may request access to, correction of, deletion of, or suspension of processing of their personal information at any time by email.</p>
+<p>Email us to request access, correction, erasure or restriction of processing. To delete your entire account, use the account deletion page.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=en">Request account deletion</a><a href="../privacy.html?lang=en">View the full privacy policy</a></div>
 <h3>Article 7 (Privacy Officer)</h3>
-<ul>
-<li>Contact: StablePay Labs Operations Team</li>
-<li>Email: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Response time: Within 7 business days</li>
-</ul>
+<p>Contact: StablePay Labs Operations Team<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>We respond within 7 business days of receiving your request.</p>
 <h3>Article 8 (Policy Changes)</h3>
 <p>Any changes to this policy will be announced through the in-app notice board at least 7 days before they take effect.</p>
 </div>
-<div class="modal-body" id="privacy-body-pt" style="display: none;">
-<p class="modal-date">Entrada em vigor: 17 de junho de 2025 · Última atualização: 26 de março de 2026</p>
-<p class="modal-contact-email">E-mail de contato: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-pt" lang="pt-BR" dir="ltr" style="display: none;">
+<p class="modal-date">Entrada em vigor: 17 de junho de 2025 · Última atualização <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=pt">Solicitar exclusão da conta</a><a href="../privacy.html?lang=pt">Ver a política de privacidade completa</a></div>
 <h3>Artigo 1 (Finalidade do tratamento de dados pessoais)</h3>
-<p>A StablePay (doravante, a “Empresa”) trata dados pessoais para as finalidades abaixo. Os dados tratados não serão usados para finalidades diferentes e, caso a finalidade mude, as medidas necessárias serão adotadas, incluindo consentimento separado quando exigido.</p>
-<ul>
-<li>Cadastro e gestão de membros (incluindo vinculação de contas de login social)</li>
-<li>Prestação do serviço e processamento de pagamentos</li>
-<li>Atendimento ao cliente e tratamento de reclamações</li>
-<li>Melhoria do serviço e desenvolvimento de novos recursos</li>
-</ul>
+<ul><li>Cadastro, acesso, verificação e recuperação de conta por e-mail ou login social</li><li>Prestação do serviço e processamento de pagamentos</li><li>Atendimento ao cliente e tratamento de reclamações</li><li>Melhoria do serviço e desenvolvimento de novos recursos</li></ul>
 <h3>Artigo 2 (Dados pessoais coletados)</h3>
-<p>A Empresa coleta apenas o mínimo de dados pessoais necessário para prestar o serviço.</p>
-<ul>
-<li>Obrigatórios: informações da conta de login social (endereço de e-mail, apelido), informações de identificação do dispositivo</li>
-<li>Opcionais: imagem de perfil</li>
-<li>Coleta automática: histórico de uso do aplicativo, logs de acesso e histórico de transações de pagamento</li>
-</ul>
+<ul><li>Usamos seu e-mail, ID de usuário, dados de autenticação e de verificação do PIN de recuperação. Também podemos tratar o nome ou apelido do serviço de login e o nome da loja informado opcionalmente.</li><li>Para pagamentos, liquidações, recibos e reembolsos, usamos endereço da carteira, ativo, rede, valor, data, ID e status da transação. Usamos dados de compra para verificar assinaturas, pedidos e aprovações para tarefas delegadas e mensagens para atendimento.</li><li>Para operar e proteger o serviço e enviar notificações, podemos tratar endereços IP, identificadores de dispositivo e instalação, registros de acesso e uso e tokens de notificação.</li></ul>
+<p>Este site usa o Google Analytics para medir visitas. Cookies, informações do navegador, páginas vistas e dados de uso podem ser enviados ao Google. Você pode gerenciar cookies no navegador.</p>
 <h3>Artigo 3 (Prazo de retenção e uso)</h3>
-<ul>
-<li>Exclusão imediata após o cancelamento da conta (salvo quando a legislação exigir retenção)</li>
-<li>Registros relacionados ao comércio eletrônico: 5 anos</li>
-<li>Registros de reclamações de consumidores e resolução de disputas: 3 anos</li>
-</ul>
+<p>Após a verificação, excluímos sua conta StablePay e os dados associados, como e-mail, perfil, vínculos com carteiras e tokens de notificação. Suas carteiras externas e contas de redes sociais são mantidas.</p>
+<p>Exclusão imediata após o cancelamento da conta (salvo quando a legislação exigir retenção)</p>
+<p>Quando se aplica a legislação sul-coreana de comércio eletrônico, guardamos separadamente registros de contratos, desistências, pagamentos e fornecimento por 5 anos e registros de reclamações e disputas de consumidores por 3 anos. Ao fim desses prazos, nós os excluímos.</p>
+<p>A StablePay não pode alterar, apagar ou limitar o tempo de permanência de endereços de carteira, valores e IDs de transações já gravados em blockchains públicas.</p>
 <h3>Artigo 4 (Chave privada e informações da carteira)</h3>
-<p>O StablePay opera em uma estrutura Non-Custodial.</p>
-<ul>
-<li>A chave privada é armazenada somente no Android Keystore do dispositivo do usuário.</li>
-<li>A chave privada não é enviada ao servidor nem fica sob custódia da Empresa.</li>
-<li>Todas as transações são executadas apenas após assinatura direta do usuário.</li>
-<li>A câmera é usada somente para leitura de QR code, e nenhuma imagem é armazenada ou transmitida.</li>
-</ul>
+<p>Você controla as chaves privadas da carteira no seu dispositivo. O Android Keystore protege as chaves da carteira integrada. A câmera lê códigos QR. Imagens da câmera e chaves privadas não são enviadas aos servidores da StablePay. Usamos conexões criptografadas como HTTPS.</p>
 <h3>Artigo 5 (Fornecimento a terceiros)</h3>
-<p>Em princípio, a Empresa não fornece dados pessoais do usuário a terceiros.</p>
-<ul>
-<li>Quando houver consentimento prévio do usuário</li>
-<li>Quando exigido por lei ou solicitado por autoridade investigativa competente</li>
-</ul>
+<p>A StablePay Labs usa o Google Firebase para autenticação, armazenamento, processamento no servidor, verificações de segurança e notificações. Trocamos dados da conta e de autenticação com o serviço escolhido (Google, Kakao ou Facebook) e dados de verificação de assinaturas com o Google Play.</p>
+<p>O nome da loja e os contatos fornecidos pelo vendedor podem aparecer na solicitação de pagamento ou no recibo.</p>
+<p>A contraparte, a carteira escolhida, a Reown (WalletConnect) e os provedores de redes blockchain podem receber endereços de carteira e dados de transação necessários. Outros compartilhamentos exigem consentimento ou base legal.</p>
 <h3>Artigo 6 (Direitos do usuário)</h3>
-<p>O usuário pode solicitar, a qualquer momento, acesso, correção, exclusão ou suspensão do tratamento de seus dados pessoais.</p>
+<p>Envie um e-mail para solicitar acesso, correção, exclusão ou restrição do tratamento. Para excluir a conta inteira, use a página de solicitação de exclusão.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=pt">Solicitar exclusão da conta</a><a href="../privacy.html?lang=pt">Ver a política de privacidade completa</a></div>
 <h3>Artigo 7 (Responsável pela proteção de dados pessoais)</h3>
-<ul>
-<li>Responsável: Equipe de Operações da StablePay Labs</li>
-<li>E-mail: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Prazo de atendimento: até 7 dias úteis após o recebimento</li>
-</ul>
+<p>Responsável: Equipe de Operações da StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Respondemos em até 7 dias úteis após o recebimento da solicitação.</p>
 <h3>Artigo 8 (Alterações nesta política de privacidade)</h3>
 <p>Esta política de privacidade entra em vigor na data indicada. Em caso de alteração, a Empresa informará com pelo menos 7 dias de antecedência antes da entrada em vigor.</p>
 </div>
-<div class="modal-body" id="privacy-body-es" style="display: none;">
-<p class="modal-date">Entrada en vigor: 17 de junio de 2025 · Última actualización: 26 de marzo de 2026</p>
-<p class="modal-contact-email">Correo electrónico de contacto: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="modal-body" id="privacy-body-es" lang="es" dir="ltr" style="display: none;">
+<p class="modal-date">Entrada en vigor: 17 de junio de 2025 · Última actualización <time datetime="2026-12-30" dir="ltr">2026-12-30</time></p>
+<p class="modal-contact-email"><bdi>StablePay Labs</bdi> · <a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=es">Solicitar la eliminación de la cuenta</a><a href="../privacy.html?lang=es">Ver la política de privacidad completa</a></div>
 <h3>Artículo 1 (Finalidad del tratamiento de datos personales)</h3>
-<p>StablePay (en adelante, la “Empresa”) trata datos personales para las finalidades indicadas a continuación. Los datos tratados no se utilizarán para finalidades distintas y, si la finalidad cambia, se adoptarán las medidas necesarias, incluido el consentimiento adicional cuando corresponda.</p>
-<ul>
-<li>Registro y gestión de miembros (incluida la vinculación de cuentas de inicio de sesión social)</li>
-<li>Prestación del servicio y procesamiento de pagos</li>
-<li>Atención al cliente y gestión de reclamaciones</li>
-<li>Mejora del servicio y desarrollo de nuevas funciones</li>
-</ul>
+<ul><li>Registro, inicio de sesión, verificación y recuperación de la cuenta por correo o redes sociales</li><li>Prestación del servicio y procesamiento de pagos</li><li>Atención al cliente y gestión de reclamaciones</li><li>Mejora del servicio y desarrollo de nuevas funciones</li></ul>
 <h3>Artículo 2 (Datos personales recopilados)</h3>
-<p>La Empresa recopila únicamente el mínimo de datos personales necesarios para prestar el servicio.</p>
-<ul>
-<li>Obligatorios: información de la cuenta de inicio de sesión social (correo electrónico, apodo), información de identificación del dispositivo</li>
-<li>Opcionales: imagen de perfil</li>
-<li>Recopilación automática: historial de uso de la app, registros de acceso e historial de transacciones de pago</li>
-</ul>
+<ul><li>Usamos tu correo, ID de usuario y datos de autenticación y verificación del PIN de recuperación. También podemos tratar el nombre o alias del proveedor de acceso y el nombre de la tienda que indiques de manera opcional.</li><li>Para pagos, liquidaciones, recibos y reembolsos usamos direcciones de cartera, activo, red, importe, fecha, hora, ID y estado de la transacción. Usamos datos de compra para verificar suscripciones, pedidos y autorizaciones para tareas delegadas y mensajes para prestar asistencia.</li><li>Podemos tratar la dirección IP, los identificadores de dispositivo e instalación, los registros de acceso y uso y los tokens de notificaciones para operar y proteger el servicio y enviar avisos.</li></ul>
+<p>Este sitio utiliza Google Analytics para medir las visitas. Se pueden enviar a Google cookies, información del navegador, páginas vistas y datos de uso. Puedes gestionar las cookies en tu navegador.</p>
 <h3>Artículo 3 (Periodo de conservación y uso)</h3>
-<ul>
-<li>Eliminación inmediata al cancelar la cuenta (salvo cuando la ley exija conservación)</li>
-<li>Registros relacionados con comercio electrónico: 5 años</li>
-<li>Registros de reclamaciones de consumidores y resolución de disputas: 3 años</li>
-</ul>
+<p>Tras la verificación, eliminamos la cuenta de StablePay y los datos asociados, como el correo, el perfil, los vínculos con carteras y los tokens de notificaciones. Las carteras externas y las cuentas de redes sociales se mantienen.</p>
+<p>Eliminación inmediata al cancelar la cuenta (salvo cuando la ley exija conservación)</p>
+<p>Cuando se aplica la normativa surcoreana de comercio electrónico, guardamos por separado los registros de contratos, desistimientos, pagos y entregas durante 5 años y los de reclamaciones o disputas de consumidores durante 3 años. Al finalizar esos plazos, los eliminamos.</p>
+<p>StablePay no puede modificar, borrar ni limitar la permanencia de direcciones de cartera, importes e identificadores de transacción registrados en cadenas de bloques públicas.</p>
 <h3>Artículo 4 (Clave privada e información de la cartera)</h3>
-<p>StablePay opera bajo una estructura no custodial (Non-Custodial).</p>
-<ul>
-<li>La clave privada se almacena únicamente en el Android Keystore del dispositivo del usuario.</li>
-<li>La clave privada no se transmite al servidor ni queda bajo custodia de la Empresa.</li>
-<li>Todas las transacciones se ejecutan solo cuando el usuario firma directamente.</li>
-<li>La cámara se utiliza únicamente para escanear códigos QR y ninguna imagen se guarda ni se transmite.</li>
-</ul>
+<p>Controlas las claves privadas en tu dispositivo. Android Keystore protege las claves de la cartera integrada. La cámara lee códigos QR. Ni las imágenes ni las claves privadas se envían a los servidores de StablePay. Las conexiones con el servidor se cifran mediante protocolos como HTTPS.</p>
 <h3>Artículo 5 (Cesión a terceros)</h3>
-<p>En principio, la Empresa no cede datos personales del usuario a terceros.</p>
-<ul>
-<li>Cuando el usuario haya dado su consentimiento previo</li>
-<li>Cuando lo exija la ley o lo solicite una autoridad investigadora competente</li>
-</ul>
+<p>StablePay Labs usa Google Firebase para la autenticación, el almacenamiento, el procesamiento en servidores, las comprobaciones de seguridad y las notificaciones. Intercambiamos datos de cuenta y autenticación con el servicio elegido (Google, Kakao o Facebook) y datos de verificación de suscripciones con Google Play.</p>
+<p>Las solicitudes de pago o los recibos pueden mostrar el nombre de la tienda y los datos de contacto facilitados por el vendedor.</p>
+<p>La contraparte, la cartera elegida, Reown (WalletConnect) y los proveedores de redes blockchain pueden recibir las direcciones y los datos de la transacción necesarios. Para otras comunicaciones se requiere consentimiento o una base legal.</p>
 <h3>Artículo 6 (Derechos del usuario)</h3>
-<p>El usuario puede solicitar en cualquier momento el acceso, la rectificación, la eliminación o la suspensión del tratamiento de sus datos personales.</p>
+<p>Escríbenos para solicitar acceso, rectificación, supresión o limitación del tratamiento. Para eliminar la cuenta completa, utiliza la página de solicitud de eliminación.</p>
+<div class="policy-actions"><a class="policy-delete" href="../delete-account.html?lang=es">Solicitar la eliminación de la cuenta</a><a href="../privacy.html?lang=es">Ver la política de privacidad completa</a></div>
 <h3>Artículo 7 (Responsable de protección de datos personales)</h3>
-<ul>
-<li>Responsable: Equipo de Operaciones de StablePay Labs</li>
-<li>Correo electrónico: <a href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a></li>
-<li>Plazo de atención: dentro de los 7 días hábiles siguientes a la recepción</li>
-</ul>
+<p>Responsable: Equipo de Operaciones de StablePay Labs<br><a class="contact-address" dir="ltr" href="mailto:stablepay2025@stablepaylabs.kr">stablepay2025@stablepaylabs.kr</a><br>Respondemos en un plazo de 7 días hábiles desde la recepción de la solicitud.</p>
 <h3>Artículo 8 (Cambios en esta política de privacidad)</h3>
 <p>Esta política de privacidad entra en vigor en la fecha indicada. En caso de cambios, se informará con al menos 7 días de antelación antes de su aplicación.</p>
 </div>
@@ -2126,5 +1825,5 @@
 </div>
 </div>
 
-<script src="../assets/stablepay.js" defer></script></body>
+<script src="../assets/stablepay.js?v=20261230a" defer></script></body>
 </html>
